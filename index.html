@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kế hoạch TMĐT HERMOD 2027</title>
+<meta name="robots" content="noindex">
+<style>html{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: white page like hermod.com.vn; sticky white header; stacked 16:9 slide frames with hairline borders; navy type, red/orange accents; fade-up on enter, shine on photos */
+:root{
+--navy:#292663;--red:#e21f35;--orange:#ec5a33;--ink:#101012;--mute:#6b6b7b;--line:#ebebeb;--soft:#f8f8f8;--cream:#f4f4f8;--ok:#1d8a52;--warn:#b87300;--bad:#d01c30;
+--font:"Mulish","Helvetica Neue",Helvetica,Arial,sans-serif;
+color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ffffff;color:var(--ink);font:15px/1.55 var(--font);overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{text-wrap:balance;color:var(--navy)}
+ul,ol{margin:0;padding-left:1.15em}li{margin:.22em 0}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#fff}
+/* header */
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+.hd .in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:18px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hd img{height:34px;width:auto}
+.hd nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+.hd nav a{flex:none;text-decoration:none;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);padding:9px 10px;position:relative}
+.hd nav a::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.4,0,.2,1)}
+.hd nav a:hover::after,.hd nav a.on::after,.hd nav a:focus-visible::after{transform:scaleX(1)}
+.hd nav a:focus-visible{outline:2px solid var(--orange);outline-offset:-2px}
+.ctr{flex:none;display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px;color:var(--navy);font-variant-numeric:tabular-nums}
+.ctr button{all:unset;cursor:pointer;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:14px;color:var(--navy);transition:all .15s}
+.ctr button:hover,.ctr button:focus-visible{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:700px){.ctr{display:none}}
+/* deck */
+.deck{display:grid;gap:34px;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1280px;margin:0 auto}
+.slide{position:relative;background:#fff;border:1px solid var(--line);min-height:calc((min(100vw, 1280px) - 32px) * 0.5625);display:flex;flex-direction:column;padding:clamp(18px,3.2vw,44px) clamp(18px,3.6vw,52px) clamp(34px,3.8vw,52px);overflow:hidden;scroll-margin-top:70px;box-shadow:0 10px 30px -18px rgba(41,38,99,.25)}
+@media (max-width:900px){.slide{min-height:0}}
+.slide::after{content:attr(data-n);position:absolute;right:20px;bottom:14px;font-weight:700;font-size:12px;color:var(--mute);letter-spacing:.06em}
+.slide::before{content:"";position:absolute;left:clamp(18px,3.6vw,52px);bottom:18px;width:44px;height:4px;background:linear-gradient(90deg,var(--red) 0 60%,var(--orange) 60%)}
+.eyebrow{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.st{font-size:clamp(24px,2.9vw,40px);line-height:1.08;font-weight:900;text-transform:uppercase;margin-bottom:6px;letter-spacing:-.005em}
+.sub{color:var(--mute);font-size:15px;max-width:86ch}
+.body{flex:1;display:grid;gap:18px;margin-top:18px;align-content:start}
+.c2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.c64{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.c46{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+@media (max-width:900px){.c2,.c3,.c4,.c64,.c46{grid-template-columns:1fr}}
+.col{display:grid;gap:12px;align-content:start}
+.box{background:var(--soft);border:1px solid var(--line);padding:14px 16px}
+.box h3{font-size:16px;font-weight:900;line-height:1.2;margin-bottom:6px;text-transform:uppercase}
+.box.nv{background:var(--navy);border-color:var(--navy);color:#fff}.box.nv h3{color:#fff}.box.nv .small{color:#cfcdf1}
+.small{font-size:13px;color:var(--mute)}
+.t14{font-size:14px}
+.note{font-size:13px;color:var(--mute);border-left:3px solid var(--orange);padding-left:10px}
+.big{font-weight:900;font-size:clamp(30px,3.8vw,52px);line-height:1;color:var(--navy);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.big.r{color:var(--red)}.big.o{color:var(--orange)}
+.kp{display:grid;gap:3px}.kp span{font-size:13px;color:var(--mute)}
+.tag{display:inline-block;font-weight:800;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;background:var(--orange);color:#fff}
+.tag.r{background:var(--red)}.tag.n{background:var(--navy)}.tag.g{background:var(--ok)}
+.box.nv .tag.n{background:#fff;color:var(--navy)}
+.pill{display:inline-block;font-size:12px;font-weight:800;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.pill.ok{background:#e3f4ea;color:var(--ok)}.pill.warn{background:#fbf0dc;color:var(--warn)}.pill.bad{background:#fde6e8;color:var(--bad)}
+/* photos with shine (HERMOD banner-effect) */
+.ph{position:relative;overflow:hidden;background:var(--cream)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph::after{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45),rgba(255,255,255,0));transform:skewX(-25deg);pointer-events:none}
+.ph:hover::after{animation:shine 1.1s}
+.ph:hover img{transform:scale(1.04)}
+@keyframes shine{100%{left:125%}}
+.cap{font-size:12px;color:var(--mute);margin-top:5px;font-weight:600}
+.strip{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr))}
+.strip .ph{aspect-ratio:1}
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td.w,th.w{white-space:normal;min-width:170px;text-align:left}
+thead th{background:var(--navy);color:#fff;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+tbody tr:nth-child(even) td{background:var(--soft)}
+tbody tr:last-child td{border-bottom:0}
+tr.hl td{font-weight:800;color:var(--navy)}
+.neg{color:var(--bad);font-weight:800}.pos{color:var(--ok);font-weight:800}
+/* bars */
+.hbar{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) 64px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.hbar .t{height:16px;background:var(--cream);overflow:hidden}
+.hbar .t i{display:block;height:100%;background:var(--navy)}
+.hbar .t i.o{background:var(--orange)}.hbar .t i.r{background:var(--red)}.hbar .t i.g{background:#c9c8dc}
+.hbar b{text-align:right;font-variant-numeric:tabular-nums;color:var(--navy)}
+.stack{display:flex;height:30px;overflow:hidden;font-size:12px;font-weight:800;color:#fff}
+.stack span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:6px}
+.lg i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.rev{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;align-items:end;height:260px;border-bottom:2px solid var(--line);padding-top:10px}
+.rev .cl{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.rev .v{font-weight:900;font-size:14px;text-align:center;margin-bottom:3px;color:var(--navy)}
+.rev .tt{background:var(--navy)}.rev .sp{background:var(--orange)}
+.rev .pr{font-size:11px;text-align:center;font-weight:800;margin-top:4px}
+.xl{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;font-size:12px;text-align:center;color:var(--mute);margin-top:4px;font-weight:700}
+/* products with hover swap (HERMOD has-hover) */
+.pg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
+.pc{display:flex;flex-direction:column;gap:5px}
+.pc .ph{aspect-ratio:1}
+.pc .ph img+img{position:absolute;inset:0;opacity:0;transition:opacity .35s}
+.pc:hover .ph img+img{opacity:1}
+.pc h4{font-size:13px;line-height:1.25;font-weight:700}
+.pc .pr{font-weight:900;font-size:17px;color:var(--red)}
+.pc .s{font-size:12px;color:var(--mute)}
+/* cover */
+.cover{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.cover .tx{padding:clamp(22px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.cover h1{font-size:clamp(36px,5vw,72px);line-height:.98;font-weight:900;text-transform:uppercase;letter-spacing:-.015em}
+.cover h1 em{font-style:normal;color:var(--red)}
+.cover .pics{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:4px}
+.cover .pics .ph:first-child{grid-row:span 2}
+@media (max-width:900px){.cover{grid-template-columns:1fr}.cover .pics{height:320px;order:-1}}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 26px}
+.toc a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);transition:padding .25s}
+.toc a b{font-weight:900;font-size:30px;color:var(--red)}
+.toc a span{font-weight:900;font-size:17px;text-transform:uppercase;color:var(--navy)}
+.toc a small{display:block;font-weight:500;font-size:12px;color:var(--mute);text-transform:none}
+.toc a:hover,.toc a:focus-visible{padding-left:8px}
+@media (max-width:900px){.toc{grid-template-columns:1fr}}
+/* section divider */
+.sec{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sec .in{padding:clamp(22px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.sec .n{font-weight:900;font-size:clamp(70px,10vw,150px);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--red)}
+.sec h2{font-size:clamp(34px,4.6vw,64px);line-height:1;text-transform:uppercase;font-weight:900}
+.sec .ph{height:100%}
+@media (max-width:900px){.sec{grid-template-columns:1fr}.sec .ph{height:240px;order:-1}}
+.phase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.phase>div{padding:16px 18px;border-top:5px solid var(--navy);background:var(--soft)}
+.phase>div:nth-child(2){border-color:var(--orange)}.phase>div:nth-child(3){border-color:var(--red)}
+.phase h3{font-size:22px;font-weight:900;text-transform:uppercase;margin:4px 0 6px}
+.phase .m{font-size:12px;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+@media (max-width:900px){.phase{grid-template-columns:1fr}}
+.keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.keys .box b{font-weight:900;font-size:32px;color:var(--orange);display:block;line-height:1;margin-bottom:6px}
+@media (max-width:900px){.keys{grid-template-columns:1fr 1fr}}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cal .box b{display:block;font-weight:900;font-size:22px;color:var(--red)}
+.cal .box{font-size:13px;padding:10px 12px}
+@media (max-width:900px){.cal{grid-template-columns:1fr 1fr}}
+.layer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.layer .box{border-top:5px solid var(--navy)}
+.layer .box:nth-child(2){border-top-color:#5d5ab0}.layer .box:nth-child(3){border-top-color:var(--orange)}.layer .box:nth-child(4){border-top-color:var(--red)}
+@media (max-width:900px){.layer{grid-template-columns:1fr}}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.ladder>div{padding:12px 14px;border-left:1px solid var(--line);position:relative}
+.ladder>div:first-child{border-left:0}
+.ladder b{display:block;font-weight:900;font-size:13px;text-transform:uppercase;color:var(--navy)}
+.ladder i{font-style:normal;font-weight:900;font-size:26px;color:var(--orange);display:block;line-height:1}
+@media (max-width:900px){.ladder{grid-template-columns:1fr 1fr}}
+.cover .ph img,.sec .ph img{position:absolute;inset:0}
+.cover .pics{grid-template-rows:repeat(2,minmax(0,1fr))}
+.pg.r8{grid-template-columns:repeat(8,minmax(0,1fr))}.pg.r7{grid-template-columns:repeat(7,minmax(0,1fr))}.pg.r4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.pg.r8,.pg.r7,.pg.r4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#catA,#catQ,#catP{gap:8px}
+#catA .ph,#catQ .ph,#catP .ph{aspect-ratio:4/3}
+#catA .pc,#catQ .pc,#catP .pc{gap:2px}
+#catA h4,#catQ h4,#catP h4{font-size:12px}
+#catA .pr,#catQ .pr,#catP .pr{font-size:15px}
+th,td{white-space:normal}
+#rise td,#rise th,#pl td,#budget td,#cumt td{white-space:nowrap}
+.big{white-space:nowrap}
+.cover h1{font-size:clamp(32px,4.2vw,60px)}
+.btn{display:grid;gap:2px;text-decoration:none;background:var(--navy);color:#fff;padding:14px 18px;position:relative;overflow:hidden;transition:background .2s}
+.btn b{font-weight:900;font-size:16px;text-transform:uppercase}.btn span{font-size:13px;color:#cfcdf1}
+.btn::after{content:"↗";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px;transition:transform .2s}
+.btn:hover,.btn:focus-visible{background:var(--red)}.btn:hover::after{transform:translate(4px,-50%)}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}.btn.alt span{color:var(--mute)}.btn.alt:hover{background:var(--soft)}
+.warnbox{background:#fff5f6;border:1px solid #f6c3c9;padding:14px 16px}
+.warnbox h3{color:var(--red);font-size:20px;font-weight:900;text-transform:uppercase;margin-bottom:6px}
+svg text{fill:var(--ink);font-family:var(--font)}
+/* enter animation: resting state is visible; .play replays a fade-up */
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.slide.play .rv{animation:fadeInUp .75s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*90ms)}
+.slide.play .ph img.kb{animation:kb 1.4s cubic-bezier(.2,.7,.2,1) both}
+}
+@keyframes fadeInUp{0%{opacity:0;transform:translate(0,26px)}100%{opacity:1;transform:none}}
+@keyframes kb{0%{transform:scale(1.12)}100%{transform:scale(1)}}
+.kocs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.kc{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;min-width:0}.kc img,.kc .av{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--orange);margin-bottom:4px}.av{display:flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;font-weight:900;font-size:24px}.kc .h{font-size:12px;color:var(--mute);word-break:break-all}.kc p{font-size:13px;margin:0}.kc .sm{font-size:12px;color:var(--mute)}.kc .fee{margin-top:auto;background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:3px 10px;border-radius:20px}.sub5{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px}.sub5 span{display:flex;align-items:center;gap:6px}.sub5 img,.sub5 .sm2{width:34px;height:34px;border-radius:50%;object-fit:cover;font-size:12px;font-style:normal}@media (max-width:900px){.kocs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<header class="hd"><div class="in">
+<img src="logo.jpg" alt="Hermod">
+<nav id="tnav" aria-label="Các phần"></nav>
+<div class="ctr"><span id="pos">1 / 1</span><button id="prev" aria-label="Slide trước">&#8593;</button><button id="next" aria-label="Slide sau">&#8595;</button></div>
+</div></header>
+
+<main class="deck" id="deck">
+
+<section class="slide cover" id="s-cover">
+<div class="tx">
+<span class="eyebrow">Kế hoạch thương mại điện tử · T1–T9/2027</span>
+<h1>Từ 0 lên <em>1,2 tỷ/tháng</em> trên TikTok Shop &amp; Shopee</h1>
+<p class="sub">Mở 2 shop cùng lúc từ tháng 1 và bán toàn quốc. Đầu năm dồn booking KOC và nội dung vào khách miền Trung, miền Nam, nơi trời đã nóng. Vào hè thì tăng tốc cả nước. Livestream bắt đầu từ tháng 3. Tăng giá 2 đợt: 1/4 và 1/7.</p>
+<div style="display:flex;gap:26px;flex-wrap:wrap">
+<div class="kp"><b class="big r">1,2 tỷ</b><span>doanh thu T9 · Shopee 70%</span></div>
+<div class="kp"><b class="big">5,6 tỷ</b><span>cộng 9 tháng · hoàn vốn khoảng 6/6</span></div>
+<div class="kp"><b class="big o">14,7%</b><span>lãi công ty T9 · sau 2 đợt tăng giá</span></div></div>
+<p class="small">Số liệu thị trường: Kalodata, TikTok Shop Việt Nam, 180 ngày 01/07–27/12/2026 · Lập ngày 28/12/2026</p>
+</div>
+<div class="pics">
+<div class="ph"><img class="kb" src="ev1.jpg" alt="Người chơi mặc áo HERMOD tại giải Pickleball VTV Cup 2026"></div>
+<div class="ph"><img src="tl06a.jpg" alt="Áo đôi Coollite TL06"></div>
+<div class="ph"><img src="cr04a.jpg" alt="Áo đôi CR04 Aeroflex"></div>
+</div>
+</section>
+
+<section class="slide" id="s-toc">
+<span class="eyebrow">Nội dung</span>
+<h2 class="st">10 phần của kế hoạch</h2>
+<div class="body"><div class="toc" id="toc"></div></div>
+</section>
+
+<!-- 01 -->
+<section class="slide sec" id="p1"><div class="in"><span class="n">01</span><h2>Thương hiệu HERMOD</h2><p class="sub">Những gì HERMOD đã có, và những gì còn thiếu khi lên sàn.</p></div><div class="ph"><img class="kb" src="ev3.jpg" alt="Đội HERMOD tại Pickleball VTV Cup 2026"></div></section>
+
+<section class="slide">
+<span class="eyebrow">01 · Thương hiệu</span>
+<h2 class="st">HERMOD đã có thứ mà shop mới phải bỏ tiền mua</h2>
+<p class="sub">Công ty TNHH Thể thao &amp; TM Miền Bắc, thành lập tháng 3/2018. Có xưởng may khoảng 100 công nhân ở Hoàng Ngân, Thanh Xuân, Hà Nội.</p>
+<div class="body c64">
+<div class="c2" style="display:grid;gap:8px">
+<div class="ph" style="aspect-ratio:3/2"><img src="ev2.jpg" alt="Gian hàng HERMOD tại Pickleball VTV Cup 2026"></div>
+<div class="ph" style="aspect-ratio:3/2"><img src="ev9.jpg" alt="Trận đấu pickleball tại giải HERMOD tài trợ"></div>
+<div class="ph" style="aspect-ratio:3/2"><img src="ev5.jpg" alt="Giải pickleball các CLB"></div>
+<div class="ph" style="aspect-ratio:3/2"><img src="ev7.jpg" alt="Đội ngũ HERMOD tại sự kiện"></div>
+</div>
+<div class="col">
+<div class="kp"><b class="big r">Top 10</b><span>Thương hiệu Uy tín Quốc gia 2025</span></div>
+<div class="kp"><b class="big">VTV Cup 2026</b><span>Tài trợ trang phục Pickleball VTV Cup 2026 và Cup Glory 2026</span></div>
+<div class="kp"><b class="big o">PROX48 Gen 2</b><span>Bóng thi đấu chính thức tại các giải</span></div>
+<div class="kp"><b class="big">~100</b><span>công nhân xưởng: tự làm combo, quà tặng, đủ hàng cho mùa hè</span></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">01 · Hệ sản phẩm</span>
+<h2 class="st">Đủ bộ cho người chơi, từ áo đến vợt</h2>
+<p class="sub">Áo, quần, tất, đồ bảo vệ khớp, vợt và bóng pickleball.</p>
+<div class="body">
+<div class="strip" style="grid-template-columns:repeat(6,minmax(0,1fr))">
+<div><div class="ph"><img src="tl06nu.jpg" alt="Áo nữ TL06"></div><div class="cap">Áo TL06 Coollite</div></div>
+<div><div class="ph"><img src="bn3.jpg" alt="Áo đôi"></div><div class="cap">Áo đôi nam nữ</div></div>
+<div><div class="ph"><img src="ch01.jpg" alt="Áo CH01"></div><div class="cap">Áo Climachill CH01</div></div>
+<div><div class="ph"><img src="cl03nu.jpg" alt="Áo nữ CL03"></div><div class="cap">Áo nữ Climacool CL03</div></div>
+<div><div class="ph"><img src="cr01nu.jpg" alt="Áo nữ CR01"></div><div class="cap">Áo Caro CR01</div></div>
+<div><div class="ph"><img src="bn4.jpg" alt="Áo polo trắng"></div><div class="cap">BST polo</div></div>
+</div>
+<div class="strip" style="grid-template-columns:repeat(6,minmax(0,1fr))">
+<div><div class="ph"><img src="tat1.jpg" alt="Tất thể thao"></div><div class="cap">Tất Active</div></div>
+<div><div class="ph"><img src="hm106.jpg" alt="Băng gối HM106"></div><div class="cap">Băng gối HM106</div></div>
+<div><div class="ph"><img src="hm120.jpg" alt="Bó gối HM120"></div><div class="cap">Bó gối HM120</div></div>
+<div><div class="ph"><img src="bong.jpg" alt="Bóng PROX48"></div><div class="cap">Bóng PROX48 Gen 2</div></div>
+<div><div class="ph"><img src="vot10.jpg" alt="Vợt HM010"></div><div class="cap">Vợt HM010</div></div>
+<div><div class="ph"><img src="vot1.jpg" alt="Vợt HM001"></div><div class="cap">Vợt HM001 Luxury</div></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">01 · Thương hiệu</span>
+<h2 class="st">Điểm mạnh, điểm yếu và vị trí trên sàn</h2>
+<div class="body c3">
+<div class="box"><span class="tag g">Điểm mạnh</span><ul class="t14" style="margin-top:8px">
+<li>Có xưởng: chủ động hàng, làm combo và quà tặng nhanh, giá vốn tốt.</li>
+<li>Bảo chứng thật: giải VTV, Top 10 Thương hiệu Uy tín.</li>
+<li>Đủ bộ cho người chơi pickleball: áo, quần, tất, bóng, vợt, đồ bảo vệ khớp.</li>
+<li>Vải công nghệ có tên riêng (Coollite, Climacool, Climachill, Aeroflex), dễ kể chuyện trên video.</li></ul></div>
+<div class="box"><span class="tag r">Điểm yếu</span><ul class="t14" style="margin-top:8px">
+<li>Chưa có shop, chưa có đánh giá, chưa có video bán hàng.</li>
+<li>TikTok @thoitrangthethaohermod ít follow, Facebook chủ yếu đăng tin sự kiện.</li>
+<li>Thương hiệu mạnh ở miền Bắc, khách miền Nam còn ít biết.</li>
+<li>Chưa có VĐV làm đại sứ như Kamito, Kaiwin, Soxter.</li></ul></div>
+<div class="box nv"><span class="tag">Định vị</span>
+<p style="margin-top:10px;font-weight:900;font-size:21px;line-height:1.2;text-transform:uppercase">“Thể thao là phong cách, không chỉ là vận động”</p>
+<p class="t14" style="margin-top:8px">Đồ thể thao mặc đẹp từ sân ra phố, cho người 25–44 tuổi, thu nhập 10–40 triệu: người chơi pickleball, cầu lông, tennis và dân văn phòng.</p>
+<p class="small" style="margin-top:8px">Giá 165–265k: cao hơn hàng xưởng (75–150k), thấp hơn hàng ngoại (300k–2 triệu).</p></div>
+</div>
+</section>
+
+<!-- 02 -->
+<section class="slide sec" id="p2"><div class="in"><span class="n">02</span><h2>Thị trường</h2><p class="sub">Số liệu Kalodata, TikTok Shop Việt Nam, 180 ngày từ 01/07 đến 27/12/2026.</p></div><div class="ph"><img class="kb" src="ev6.jpg" alt="Trận đấu pickleball"></div></section>
+
+<section class="slide">
+<span class="eyebrow">02 · Quy mô thị trường</span>
+<h2 class="st">Đồ thể thao bán 1.652 tỷ trong 6 tháng, tăng 23,8%</h2>
+<p class="sub">Tốc độ tăng gần gấp đôi cả ngành Thể thao &amp; Ngoài trời (+13,5%). Thị trường lớn và vẫn đang lớn.</p>
+<div class="body c46">
+<div class="col">
+<div class="kp"><b class="big">5.595 tỷ</b><span>Cả ngành Thể thao &amp; Ngoài trời trên TikTok Shop, 180 ngày: gồm cả dụng cụ, phụ kiện, đồ cắm trại · +13,5% · 31.752 shop</span></div>
+<div class="kp"><b class="big r">1.652 tỷ</b><span>Riêng quần áo thể thao (nhóm hàng của HERMOD), nằm trong số 5.595 tỷ · +23,8% · 9.142 shop · bình quân 181 triệu/shop</span></div>
+<div class="kp"><b class="big o">71,3 tỷ</b><span>Tất thể thao · +59,3%, tăng nhanh nhất trong nhóm hàng HERMOD có</span></div>
+<p class="note">Top 10 shop chỉ chiếm 13,9% doanh thu Đồ thể thao. Chưa có shop nào thống trị, nên thương hiệu mới vẫn có chỗ.</p>
+</div>
+<div>
+<h3 style="font-size:16px;font-weight:900;text-transform:uppercase;margin-bottom:6px">Đồ thể thao chia theo ngành con · tỷ đồng · 180 ngày</h3>
+<div id="subcat"></div>
+<p class="small" style="margin-top:6px">Màu cam: ngành HERMOD đang có hàng.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">02 · Bài toán 1,2 tỷ</span>
+<h2 class="st">1,2 tỷ/tháng nghĩa là mỗi ngày phải làm được gì</h2>
+<p class="sub">Đổi mục tiêu tháng 9 ra con số hằng ngày để cả đội cùng nhìn, rồi so với các shop đang bán thật trên TikTok.</p>
+<div class="body c2">
+<div class="c2" style="display:grid;gap:10px">
+<div class="box"><b class="big">155</b><p class="small">đơn/ngày (4.651 đơn/tháng, giá trị đơn bình quân 258k sau 2 đợt tăng giá)</p></div>
+<div class="box"><b class="big r">40 tr</b><p class="small">doanh thu/ngày: TikTok 12 triệu, Shopee 28 triệu</p></div>
+<div class="box"><b class="big o">1,6 tr</b><p class="small">doanh thu/KOC/tháng: 450 KOC tạo khoảng 60% doanh thu, mỗi người khoảng 6 đơn/tháng</p></div>
+<div class="box"><b class="big">1,3 tr</b><p class="small">doanh thu/giờ live: shop live 6 tiếng/ngày (~186 giờ/tháng) tạo 20% doanh thu</p></div>
+</div>
+<div class="col">
+<div class="box"><h3>So với shop thật (ngành Áo thể thao, 180 ngày)</h3>
+<div class="hbar"><span>MIDORI SPORT (số 1)</span><div class="t"><i style="width:100%"></i></div><b>1,47 tỷ</b></div>
+<div class="hbar"><span>Coolmate for Women</span><div class="t"><i style="width:52%"></i></div><b>0,77 tỷ</b></div>
+<div class="hbar"><span>Shop số 10</span><div class="t"><i style="width:50%"></i></div><b>0,73 tỷ</b></div>
+<div class="hbar"><span>HERMOD TikTok T9</span><div class="t"><i class="r" style="width:24%"></i></div><b>0,36 tỷ</b></div>
+<p class="small" style="margin-top:6px">Doanh thu bình quân mỗi tháng. TikTok của HERMOD ở T9 mới bằng khoảng 1/4 shop số 1, nên mục tiêu này làm được.</p></div>
+<p class="note">Shopee chiếm 70% nhưng Kalodata không đo. Cần theo dõi Shopee bằng số liệu của chính shop từ tháng 1.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">02 · Kênh bán</span>
+<h2 class="st">70% doanh thu đến từ KOC, 50% từ video</h2>
+<p class="sub">Shop tự bán chỉ chiếm 20%. Muốn lớn trên TikTok thì phải có đội KOC đông và nhiều video. Livestream là kênh thứ hai.</p>
+<div class="body c2">
+<div class="col" id="chan"></div>
+<div class="col">
+<div class="box"><h3>Áp dụng cho HERMOD</h3><ul class="t14">
+<li><b>Booking là việc số 1:</b> 5 KOC top từ tháng 3, mục tiêu 450 KOC hoạt động vào tháng 9.</li>
+<li><b>Video trước, live sau:</b> 2 content làm 80–100 video/tháng trên kênh shop. KOC làm phần còn lại.</li>
+<li><b>Tất bán qua thẻ sản phẩm mạnh (27%):</b> gắn tất làm hàng mua kèm ở mọi trang áo.</li>
+<li><b>Kamito khác thị trường:</b> 48% tự bán, 46% từ live, nhờ có đại sứ VĐV. HERMOD chưa có VĐV nên phải dựa vào KOC.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">02 · Phân khúc giá</span>
+<h2 class="st">130–280k là vùng của thương hiệu tầm trung</h2>
+<p class="sub">Chia theo giá bình quân của top 10 sản phẩm và top 10 shop ngành Áo thể thao, 180 ngày.</p>
+<div class="body c2">
+<div id="price"></div>
+<div class="box"><h3>Giá HERMOD trên thang 0–450k</h3>
+<div class="hbar"><span>Áo ba lỗ BL27</span><div class="t"><i class="o" style="width:22%"></i></div><b>98k</b></div>
+<div class="hbar"><span>Áo sát nách SN27</span><div class="t"><i class="o" style="width:37%"></i></div><b>165k</b></div>
+<div class="hbar"><span>Áo Caro CR03</span><div class="t"><i class="o" style="width:48%"></i></div><b>215k</b></div>
+<div class="hbar"><span>Quần SQ03</span><div class="t"><i class="o" style="width:50%"></i></div><b>225k</b></div>
+<div class="hbar"><span>Áo CL02</span><div class="t"><i class="o" style="width:54%"></i></div><b>245k</b></div>
+<div class="hbar"><span>Áo TL06</span><div class="t"><i class="o" style="width:59%"></i></div><b>265k</b></div>
+<div class="hbar"><span>Áo CR04</span><div class="t"><i class="r" style="width:81%"></i></div><b>365k</b></div>
+<p class="small" style="margin-top:6px">6/7 mã nằm trong vùng 100–280k. CR04 cao hơn vùng này nên dùng làm hàng hình ảnh.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">02 · Thời tiết và mùa vụ</span>
+<h2 class="st">Trời nóng tới đâu, đơn hàng tới đó</h2>
+<p class="sub">Đồ thể thao mặc khi trời nóng. Tháng 1–3 miền Bắc còn rét, nhưng TP.HCM đã 26–28°C, Đà Nẵng 22–24°C. Vì vậy đầu năm vẫn bán toàn quốc, nhưng booking KOC và nội dung dồn về khách miền Trung, miền Nam.</p>
+<div class="body c64">
+<div><svg id="temp" viewBox="0 0 640 260" role="img" aria-label="Nhiệt độ trung bình theo tháng ở Hà Nội, Đà Nẵng, TP.HCM" style="width:100%;height:auto"></svg>
+<div class="lg"><span><i style="background:var(--navy)"></i>Hà Nội</span><span><i style="background:var(--orange)"></i>Đà Nẵng</span><span><i style="background:var(--red)"></i>TP.HCM</span><span>Vùng xám: dưới 24°C, ít người mua áo cộc tay</span></div>
+<p class="small" style="margin-top:4px">Nhiệt độ trung bình tháng theo số liệu khí hậu nhiều năm, đã làm tròn.</p></div>
+<div class="col">
+<div class="box"><h3>Kalodata cho thấy gì</h3><p class="t14">30 ngày gần nhất (28/11–27/12) là giữa mùa rét miền Bắc. Dù vậy Áo thể thao vẫn bán 37,9 tỷ, bằng bình quân 6 tháng (37,7 tỷ/30 ngày). Tất thể thao còn cao hơn 25%. Mùa lạnh không làm sàn đứng lại, vì miền Nam và miền Trung vẫn mua.</p></div>
+<div class="box"><h3>Thời tiết quyết định hàng và màu</h3><p class="t14">Trời nóng: áo cộc, sát nách, ba lỗ, màu sáng (trắng, xanh nhạt, cam). Trời lạnh hoặc mưa: tất, phụ kiện, quần dài, vải nhanh khô, màu đậm (navy, đen, đỏ) vì ít lộ bẩn.</p></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">02 · Lịch mùa vụ theo miền</span>
+<h2 class="st">Bán gì, cho miền nào, theo từng tháng</h2>
+<p class="sub">Chỉ số mua là ước tính nhu cầu áo thể thao cộc tay theo thời tiết, 100 là cao điểm hè. Quảng cáo trên 2 sàn đã chạy tự động (GMV Max), nên việc của đội là booking KOC đúng miền và làm nội dung đúng thời tiết của tệp khách đó.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Tháng</th><th>Hà Nội</th><th>Đà Nẵng</th><th>TP.HCM</th><th>Chỉ số mua Bắc / Trung / Nam</th><th>KOC booking Nam · Trung · Bắc</th><th class="w">Hàng đẩy chính</th></tr></thead><tbody id="season"></tbody></table></div></div>
+</section>
+
+<!-- 03 -->
+<section class="slide sec" id="p3"><div class="in"><span class="n">03</span><h2>Đối thủ cạnh tranh</h2><p class="sub">Bắt đầu từ sản phẩm HERMOD, tìm sản phẩm giống trên TikTok Shop, rồi mới ra đối thủ thật. Số liệu Kalodata, 30 ngày 28/11–27/12/2026.</p></div><div class="ph"><img class="kb" src="ev4.jpg" alt="Giải pickleball"></div></section>
+
+<section class="slide">
+<span class="eyebrow">03 · Từ sản phẩm đến đối thủ</span>
+<h2 class="st">Quần áo HERMOD trên web chia 3 nhóm, mỗi nhóm có đối thủ riêng</h2>
+<p class="sub">Theo hermod.com.vn: 23 mẫu áo thể thao, mẫu nào cũng có bản nam, nữ và đôi nam nữ; 8 mẫu quần thể thao nam, nữ; 2 mẫu chân váy. Kiểu áo: polo có cổ, cổ tròn, cổ tim, sát nách, áo bóng chuyền. Đối thủ là các shop đang bán chạy nhất đúng từng nhóm đó.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Nhóm hàng HERMOD</th><th class="w">Mã HERMOD</th><th class="w">Đối thủ đang bán chạy</th><th>Doanh thu top 10 mã</th><th>Giá bình quân</th><th>Mức cạnh tranh</th></tr></thead><tbody id="grp"></tbody></table></div>
+<div class="c4" style="display:grid;gap:10px" id="grpimg"></div>
+<p class="note">Chỉ so với các mã có trong file giá bán 2 sàn (áo, quần, chân váy, tất). Kamito, Kaiwin, Soxter, Wika, Zocker, Jogarbola, Facolos bán chủ yếu giày và vợt, nên không xếp vào đối thủ chính ở giai đoạn này. Vợt và phụ kiện chưa đẩy mạnh, chỉ theo dõi.</p>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Đối thủ số 1 · Coolmate</span>
+<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><img src="lg_coolmate.png" alt="Coolmate" style="height:56px;width:auto"><h2 class="st" style="margin:0">78,7 tỷ trong 90 ngày, số 1 thời trang nam trên TikTok</h2></div>
+<p class="sub">Shop Coolmate trên TikTok Shop, 29/09–27/12/2026. Số liệu do KaloPilot (trợ lý AI của Kalodata) tổng hợp, đã đối chiếu với bảng shop 30 ngày: 31,75 tỷ, 107.870 đơn.</p>
+<div class="body c2">
+<div class="col">
+<div class="c2" style="display:grid;gap:10px">
+<div class="box"><b class="big">78,7 tỷ</b><p class="small">doanh thu 90 ngày · 30 ngày cuối tăng 64,7% so với 30 ngày đầu</p></div>
+<div class="box"><b class="big r">283k</b><p class="small">giá trị đơn bình quân, cao hơn ZONEF 172k, POLOVIVIP 178k</p></div>
+<div class="box"><b class="big o">7.186</b><p class="small">KOC có bán trong 90 ngày · 15 KOC đầu tạo 56% doanh thu KOC</p></div>
+<div class="box"><b class="big">24,8%</b><p class="small">doanh thu tự bán, gấp 2,5 lần đối thủ cùng nhóm (9,7%)</p></div>
+</div>
+<div class="tw"><table><thead><tr><th>Shop áo nam cùng phân khúc</th><th>90 ngày</th><th>Giá trị đơn</th><th>KOC</th></tr></thead><tbody>
+<tr class="hl"><td>Coolmate</td><td>78,69 tỷ</td><td>283,5k</td><td>74,4%</td></tr>
+<tr><td>ZONEF STUDIO</td><td>59,84 tỷ</td><td>172,3k</td><td>92,2%</td></tr>
+<tr><td>POLOVIVIP STORE</td><td>51,44 tỷ</td><td>178,1k</td><td>91,8%</td></tr>
+<tr><td>SEIXIDO</td><td>51,38 tỷ</td><td>239,4k</td><td>94,8%</td></tr>
+<tr><td>whose.</td><td>47,45 tỷ</td><td>272,8k</td><td>81,5%</td></tr>
+<tr><td>CoolCrew</td><td>40,70 tỷ</td><td>300,7k</td><td>93,2%</td></tr>
+</tbody></table></div>
+</div>
+<div class="col">
+<div class="box"><h3>Coolmate bán thế nào</h3><ul class="t14">
+<li><b>Bán theo combo:</b> combo 2–5 món tạo 37,2% doanh thu, quà tặng kèm 21,1% (tặng 1 đôi tất 14,1%), set áo + quần 10,9%, mua 3 tặng 1 / mua 2 giảm 10% thêm 8,5%.</li>
+<li><b>Tự live mạnh:</b> kênh @cool.coolmate (283 nghìn follow) tự bán 18,4 tỷ trong 3 tháng, riêng live 10,7 tỷ.</li>
+<li><b>Video phủ, live chốt:</b> video tạo 66% doanh thu. Nhưng áo polo bán 61–99% qua live, vì khách cần xem vải và form.</li>
+<li><b>Ra hàng theo mùa:</b> BST FW25/FW26, collab Marvel, Pokémon. 56.408 video trong 90 ngày.</li>
+<li><b>Có kênh pickleball riêng:</b> @coolmate.pickleball, set polo pickleball Exdry, Dink Shot, Smash Shot.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Coolmate · dòng áo polo</span>
+<h2 class="st">Polo Coolmate: 4,3 tỷ/90 ngày, bán bằng live và KOC</h2>
+<p class="sub">11 mã polo tạo 4,32 tỷ trong 90 ngày, 927 lượt KOC tham gia. Combo 3 áo ProMax-S1 tặng tất (551k) đứng đầu với 1,99 tỷ và 185 KOC. Đây là đối thủ trực tiếp của áo HERMOD.</p>
+<div class="body c64">
+<div class="tw"><table><thead><tr><th>Top KOC bán polo Coolmate (30 ngày)</th><th>Doanh thu polo</th><th>Đơn</th><th>Cách bán</th></tr></thead><tbody>
+<tr><td>Kevin Nguyen 1m84 · @kevinnguyen729</td><td>189,3 tr</td><td>372</td><td>Live 68%</td></tr>
+<tr><td>anhducmart · @anhducmart</td><td>107,2 tr</td><td>428</td><td>Video 100%</td></tr>
+<tr><td>Ú SHOP · @beushop886</td><td>100,1 tr</td><td>187</td><td>Live 89%</td></tr>
+<tr><td>Linh Cho Tim · @linhchotim</td><td>77,4 tr</td><td>182</td><td>Live 100%</td></tr>
+<tr><td>Châu Siêng Năng Review · @doanthaichau0</td><td>51,7 tr</td><td>94</td><td>Live 100%</td></tr>
+<tr><td>Trúc ly · @maianh.01_</td><td>51,7 tr</td><td>94</td><td>Live 100%</td></tr>
+<tr><td>Kiều Gia Linh · @gialinh638</td><td>50,1 tr</td><td>92</td><td>Video 99%</td></tr>
+<tr><td>Phương Vi Nguyễn · @phuong_song_sinh</td><td>37,2 tr</td><td>149</td><td>Video 100%</td></tr>
+</tbody></table></div>
+<div class="col">
+<div class="pg" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="pc"><div class="ph"><img src="k_cm3.jpg" alt="Combo 3 áo polo ProMax-S1 Coolmate"></div><span class="s">Coolmate · combo 3 polo tặng tất</span></div><div class="pc"><div class="ph"><img src="cl02a.jpg" alt="Áo HERMOD CL02"></div><span class="s">HERMOD · CL02 Climacool</span></div></div>
+<div class="box nv"><h3>HERMOD làm gì</h3><ul class="t14">
+<li>Combo 3 áo tặng tất, giá dưới 551k.</li>
+<li>Polo bán bằng live: 2 host mỗi ngày, mời KOC chuyên live đồ nam như Kevin Nguyen, Ú SHOP, Linh Cho Tim.</li>
+<li>Điểm Coolmate không có: áo đôi, giải VTV, đồ bảo vệ khớp, vợt.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Nhóm 1 · Áo polo thể thao</span>
+<h2 class="st">Coolmate thống trị áo polo thể thao: 921 triệu/30 ngày</h2>
+<p class="sub">Nhóm này giống áo CL02, CR03, CR04, CH01 của HERMOD nhất.</p>
+<div class="body"><div class="pg r8" id="g1"></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Nhóm 2 · Áo cầu lông, pickleball</span>
+<h2 class="st">Đồ cầu lông giá rẻ bán nhiều đơn, đồ pickleball còn nhỏ</h2>
+<p class="sub">V Badwear và MIXVIET bán áo cầu lông 65–80k, mỗi mã hơn 1.000 đơn/tháng. Áo pickleball riêng thì mã đứng đầu chỉ 61 triệu/tháng: thị trường còn non, chưa có thương hiệu dẫn đầu.</p>
+<div class="body"><div class="pg r7" id="g2"></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Nhóm 3 · Chân váy · và áo đôi cho mọi mẫu</span>
+<h2 class="st">Set nữ có váy bán 350–580k; áo đôi gần như chưa ai làm</h2>
+<p class="sub">UNIQ, Jasmine Flow, THEKIM bán set áo + chân váy pickleball giá cao hơn áo nam. Từ khóa “áo đôi thể thao” chỉ có 1 mã bán được 2,4 triệu/tháng.</p>
+<div class="body c64">
+<div class="pg r4" id="g3"></div>
+<div class="col">
+<div class="box" style="border:2px solid var(--orange)"><div class="c2" style="display:grid;gap:8px"><div class="ph" style="aspect-ratio:1"><img src="k_couple.jpg" alt="Áo đôi Today U Wear"></div><div class="ph" style="aspect-ratio:1"><img src="tl06a.jpg" alt="Áo đôi HERMOD TL06"></div></div><p class="small" style="margin-top:6px">Trái: áo đôi Today U Wear, 89k, 2,39 triệu/30 ngày, 17 đơn. Phải: áo đôi HERMOD TL06.</p></div>
+<div class="box nv"><h3>Cách dùng áo đôi</h3><p class="t14">Thị trường áo đôi thể thao còn rất nhỏ, nên không đặt làm chủ lực. Giai đoạn đầu bán đồ lẻ. Áo đôi chỉ mở theo dịp (Tết, 14/2, 8/3, kỷ niệm) như một combo phụ, tận dụng việc mẫu nào cũng có sẵn bản đôi.</p></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Bản đồ giá</span>
+<h2 class="st">HERMOD đứng giữa hàng giá rẻ và hàng hiệu ngoại</h2>
+<p class="sub">Mỗi chấm là 1 mã bán chạy: giá bình quân (doanh thu ÷ lượt bán) và doanh thu 30 ngày. Vùng cam là khoảng giá HERMOD sau 2 đợt tăng giá (165–305k).</p>
+<div class="body c64">
+<div><svg id="pmap" viewBox="0 0 660 330" role="img" aria-label="Bản đồ giá và doanh thu của sản phẩm đối thủ" style="width:100%;height:auto"></svg>
+<div class="lg"><span><i style="background:var(--navy)"></i>Áo polo</span><span><i style="background:var(--red)"></i>Áo cầu lông, pickleball</span><span><i style="background:#c47bd8"></i>Set nữ</span><span>Trục dọc chia theo bậc 10 lần</span></div></div>
+<div class="col">
+<div class="box"><h3>3 vùng giá</h3><ul class="t14">
+<li><b>65–80k:</b> V Badwear, MIXVIET. Nhiều đơn, lãi mỏng. HERMOD không đua.</li>
+<li><b>150–280k:</b> Coolmate, GYMSQUAD, BAZIK, Beyono, Royki. Vùng đông nhất và là vùng của HERMOD.</li>
+<li><b>350–850k:</b> Li-Ning, Jogarbola, THEKIM, adidas. Bán bằng tên hãng hoặc set nữ.</li></ul></div>
+<p class="note">Giá bình quân tính từ doanh thu chia lượt bán, gồm cả combo nhiều áo. Ví dụ combo 3 áo Coolmate có giá bình quân 552k, tức khoảng 184k/áo.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Hồ sơ đối thủ chính</span>
+<h2 class="st">6 đối thủ HERMOD cần theo dõi hằng tháng</h2>
+<div class="body"><div class="c3" style="display:grid;gap:12px" id="rcards"></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Thương hiệu thể thao Việt có đại sứ VĐV</span>
+<h2 class="st">Các hãng Việt có VĐV đại sứ: mạnh giày, vợt; HERMOD thắng ở áo</h2>
+<p class="sub">Không phải đối thủ chính của các mã trong file giá, nhưng cùng tệp người chơi pickleball và cùng tài trợ giải. Doanh thu cộng 8 mã bán chạy nhất trên TikTok Shop trong 30 ngày.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Thương hiệu</th><th class="w">Đại sứ, bảo chứng</th><th class="w">Bán chạy trên TikTok</th><th>8 mã top/30 ngày</th><th class="w">Áo, trang phục</th><th class="w">HERMOD làm gì</th></tr></thead><tbody id="kcomp"></tbody></table></div>
+<p class="small">Nguồn: Kalodata 28/11–27/12/2026; tài liệu nghiên cứu đối thủ HERMOD; báo Nhà Đầu Tư, Tiền Phong, Tuổi Trẻ, VOV.</p></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">03 · Bài học</span>
+<h2 class="st">Học đối thủ, rồi làm khác đi</h2>
+<div class="body c2">
+<div class="tw"><table><thead><tr><th>Đối thủ làm tốt</th><th class="w">HERMOD áp dụng</th></tr></thead><tbody>
+<tr><td class="w"><b>Coolmate:</b> combo 3 áo polo tặng 1 đôi tất, 805 triệu/30 ngày</td><td class="w">Combo 3 áo CL02 tặng tất, giá khoảng 199k/áo. Tất HERMOD có sẵn từ xưởng.</td></tr>
+<tr><td class="w"><b>Li-Ning:</b> ghi rõ “Badminton/Tennis” và công nghệ khô nhanh trong tên</td><td class="w">Tên mã có môn chơi và tên vải: “Áo polo pickleball Climacool CL02”.</td></tr>
+<tr><td class="w"><b>V Badwear, MIXVIET:</b> 1 mẫu nhiều màu, bán theo bộ áo + quần/váy</td><td class="w">Mỗi mã chủ lực ít nhất 5 màu, luôn có bản áo + quần SQ03.</td></tr>
+<tr><td class="w"><b>UNIQ, THEKIM:</b> set nữ có chân váy, quần bảo hộ, giá 280–500k</td><td class="w">Ra set nữ CL03 hoặc CR04 + chân váy, nâng giá trị đơn cho khách nữ.</td></tr>
+<tr><td class="w"><b>Beyono CB14:</b> tăng gần 500% nhờ mẫu mới “Airweave”</td><td class="w">Mỗi quý 1 mẫu mới có tên công nghệ riêng (Aeroflex CR04).</td></tr>
+</tbody></table></div>
+<div class="col">
+<div class="box nv"><h3>Điểm HERMOD hơn tất cả</h3><ul class="t14">
+<li>Tài trợ giải pickleball VTV Cup, Cup Glory: không đối thủ nào trong 6 shop trên có.</li>
+<li>Có áo đôi nam nữ, nhóm hàng gần như chưa có ai bán.</li>
+<li>Đủ bộ áo, quần, tất, bóng, vợt, đồ bảo vệ khớp từ 1 thương hiệu.</li>
+<li>Có xưởng, nên làm được combo và quà tặng mà vẫn giữ lãi.</li></ul></div>
+<p class="note">Nguồn: Kalodata, TikTok Shop Việt Nam, 30 ngày 28/11–27/12/2026.</p>
+</div>
+</div>
+</section>
+
+<!-- 04 -->
+<section class="slide sec" id="p4"><div class="in"><span class="n">04</span><h2>Sản phẩm &amp; combo</h2><p class="sub">Kiểm tra mã chủ lực theo số liệu, chia 3 tầng theo vai trò kinh doanh, rồi dựng combo theo hành trình mua.</p></div><div class="ph"><img class="kb" src="tl06c.jpg" alt="Áo đôi TL06"></div></section>
+
+<section class="slide">
+<span class="eyebrow">04 · Danh mục bán trên 2 sàn · Áo</span>
+<h2 class="st">12 mẫu áo theo file giá bán 2 sàn</h2>
+<p class="sub">Đúng thứ tự trong file giá. Giá chung cho cả TikTok Shop và Shopee, lãi tính theo phí 2 sàn (TikTok 40%, Shopee 60%). 3 mã chủ lực đánh dấu đỏ.</p>
+<div class="body"><div class="pg" id="catA" style="grid-template-columns:repeat(6,minmax(0,1fr))"></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Danh mục bán trên 2 sàn · Quần và phụ kiện</span>
+<h2 class="st">9 mẫu quần và 12 phụ kiện theo file giá</h2>
+<p class="sub">Quần SQ03 là chủ lực 3. Phụ kiện lãi tối thiểu 10%, dùng làm món mở đầu và quà trong combo, chưa đẩy mạnh riêng.</p>
+<div class="body"><div class="pg" id="catQ" style="grid-template-columns:repeat(7,minmax(0,1fr))"></div><div class="pg" id="catP" style="grid-template-columns:repeat(7,minmax(0,1fr))"></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Kiểm tra sản phẩm chủ lực</span>
+<h2 class="st">3 mã lẻ chủ lực và các mã hỗ trợ đều đúng hướng thị trường</h2>
+<p class="sub">Đối chiếu với số Kalodata 180 ngày. Chủ lực giai đoạn đầu là đồ lẻ, theo thứ tự file giá: TL06, CL02, SQ03. Đề xuất thêm 1 mã áo chống nắng cho mùa hè.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Ảnh</th><th class="w">Sản phẩm</th><th>Giá sàn</th><th class="w">Số thị trường</th><th>Đánh giá</th><th class="w">Cách dùng</th></tr></thead><tbody id="fit"></tbody></table></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Chiến lược 3 tầng</span>
+<h2 class="st">Mỗi tầng có một việc: kéo khách, mang lãi, giữ hình ảnh</h2>
+<p class="sub">Không chia theo giá mà chia theo vai trò trong kinh doanh. Mỗi tầng có chỉ tiêu riêng về số đơn, doanh thu và lãi để vận hành biết tối ưu cái gì.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Tầng</th><th class="w">Vai trò</th><th>Giá</th><th>Lãi</th><th>% số đơn</th><th>% doanh thu</th><th class="w">Cách bán</th><th class="w">Chỉ số đo</th></tr></thead><tbody id="tier"></tbody></table></div>
+<p class="note">Tỷ lệ là mục tiêu tháng 9. Tháng 1–2 tầng 1 chiếm khoảng 25% doanh thu để lấy đánh giá nhanh, sau đó giảm dần.</p></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Tầng 1 · Kéo khách</span>
+<h2 class="st">Dưới 100k: rẻ để thử, đủ tốt để quay lại</h2>
+<p class="sub">Không chạy quảng cáo riêng cho tầng này. Dùng làm hàng mua kèm, quà tặng và mẫu gửi KOC. Mỗi đơn tầng 1 là một khách mới để bán tầng 2 lần sau.</p>
+<div class="body c46">
+<div class="box"><h3>Quy tắc</h3><ul class="t14"><li>Lãi tối thiểu 10%, không bán lỗ để kéo đơn.</li><li>Luôn gắn ở thẻ “mua kèm” của trang áo.</li><li>Khách mua tầng 1 nhận voucher 30k cho đơn áo sau 14 ngày.</li><li>Mục tiêu: 500 đánh giá 5 sao trong tháng 1–2.</li></ul></div>
+<div class="pg" id="t1"></div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Tầng 2 · Mang lãi</span>
+<h2 class="st">3 mã chủ lực dồn lực, 3 mã đi theo mùa</h2>
+<p class="sub">Dồn KOC, video và live vào 3 mã chủ lực, thay vì chia đều cho cả 6 mã. 3 mã còn lại bật theo mùa và theo nhóm khách.</p>
+<div class="body"><div class="pg" id="t2"></div>
+<div class="c3" style="display:grid;gap:10px">
+<div class="box"><span class="tag r">Chủ lực 1 · TL06</span><p class="t14" style="margin-top:6px">Áo Coollite 06, bán lẻ nam, nữ. Lãi 15,6%, cao nhất trong 3 mã. Bản đôi chỉ mở theo dịp Tết, 14/2, 8/3.</p></div>
+<div class="box"><span class="tag r">Chủ lực 2 · CL02</span><p class="t14" style="margin-top:6px">Áo polo Climacool 02, bán lẻ nam, nữ. Cạnh tranh trực tiếp với polo ProMax-S1 của Coolmate bằng video thử vải và live.</p></div>
+<div class="box"><span class="tag r">Chủ lực 3 · SQ03</span><p class="t14" style="margin-top:6px">Quần đi kèm mọi áo. Ít bán lẻ, bán chủ yếu trong combo bộ ra sân.</p></div>
+</div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Tầng 3 · Giữ hình ảnh</span>
+<h2 class="st">BST Aeroflex giữ hình ảnh; vợt và phụ kiện để giai đoạn sau</h2>
+<p class="sub">Shop Li-Ning bán giá bình quân 840k, Wilson 2,23 triệu. Vợt HERMOD 990k–1,65 triệu nằm đúng vùng này. Tầng 3 xuất hiện trong ảnh bìa shop, video giải đấu và combo nâng cấp.</p>
+<div class="body"><div class="pg" id="t3"></div>
+<p class="note">Vợt chưa có giá vốn nên chưa tính được giá bán trên sàn. Cần có trước tháng 4 để mở bán ở giai đoạn 2.</p></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Học Coolmate</span>
+<h2 class="st">5 nguyên tắc sản phẩm của Coolmate, HERMOD áp dụng thế nào</h2>
+<p class="sub">Coolmate bán 78,7 tỷ/90 ngày nhờ cách tổ chức sản phẩm, không nhờ nhiều mã. 10 mã đầu chiếm 46,9% doanh thu. Số liệu do KaloPilot tổng hợp từ Kalodata.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Nguyên tắc</th><th class="w">Coolmate đang làm</th><th class="w">HERMOD áp dụng</th><th>Chỉ tiêu T9</th></tr></thead><tbody>
+<tr><td><b>1 · Ít mã chủ lực, dồn lực</b></td><td class="w">10 mã đầu chiếm 46,9% doanh thu. Combo 3 quần lót Bamboo một mã đã 6,18 tỷ.</td><td class="w">3 mã lẻ chủ lực theo file giá: TL06, CL02, SQ03. Dồn KOC, video, live vào 3 mã này. Áo đôi chỉ bán theo dịp.</td><td>3 mã ≥ 45% doanh thu</td></tr>
+<tr><td><b>2 · Bán theo combo</b></td><td class="w">Combo 2–5 món 37,2% doanh thu, set áo + quần 10,9%.</td><td class="w">Combo 3 áo tặng tất, bộ ra sân áo + quần, set nữ áo + chân váy. Áo đôi theo dịp.</td><td>Combo + set ≥ 35%</td></tr>
+<tr><td><b>3 · Quà ghi ngay trong tên</b></td><td class="w">“[TẶNG 01 đôi tất]”, “[MUA 3 TẶNG 1]”: quà tặng 21,1% doanh thu.</td><td class="w">Tất HERMOD có sẵn từ xưởng: ghi “[TẶNG TẤT]” trong tên mọi combo áo.</td><td>Quà tặng ~20%</td></tr>
+<tr><td><b>4 · Món lẻ giá dễ</b></td><td class="w">Áo thun lẻ 100–160k để KOC dễ kéo đơn đầu, rồi bán combo.</td><td class="w">Áo BA03 155k, T01 170k, tất 62–99k làm món mở đầu.</td><td>Món lẻ ~25% số đơn</td></tr>
+<tr><td><b>5 · Ra hàng theo mùa, có câu chuyện</b></td><td class="w">BST FW25/FW26 15,3% doanh thu; collab Marvel, Pokémon 4%.</td><td class="w">BST Hè (sát nách, Coolmax), áo phiên bản giải VTV Cup, Glory Cup, áo đôi.</td><td>1 BST mới mỗi quý</td></tr>
+</tbody></table></div>
+<p class="note">Mục tiêu combo + set là 35% doanh thu ở T9 như Coolmate, nhưng kế hoạch tài chính chỉ tính 18% cho chắc. Nếu đạt 35%, giá trị đơn bình quân tăng và số đơn cần bán giảm.</p></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Chiến lược combo</span>
+<h2 class="st">Từ mua thử đến mua cả bộ</h2>
+<p class="sub">Bộ quần áo thể thao là ngành con lớn nhất (505,9 tỷ, 31%). Khách đồ thể thao quen mua cả bộ. Combo 2 món lãi cao hơn bán lẻ, vì chỉ mất một lần phí cố định, phí giao và đóng gói.</p>
+<div class="body">
+<div class="ladder box" style="padding:0">
+<div><i>1</i><b>Mua thử</b><span class="small">Tất, bóng, băng tay dưới 100k</span></div>
+<div><i>2</i><b>Mua nhiều hơn</b><span class="small">Combo số lượng: 2 áo, 2 hộp tất</span></div>
+<div><i>3</i><b>Mua theo nhu cầu</b><span class="small">Combo chức năng: bộ ra sân, bộ mùa hè</span></div>
+<div><i>4</i><b>Mở rộng danh mục</b><span class="small">Vợt, đồ bảo vệ khớp, BST CR04</span></div>
+</div>
+<div class="c3" style="display:grid;gap:12px">
+<div class="box"><div class="ph" style="aspect-ratio:16/10;margin-bottom:8px"><img src="cl02b.jpg" alt="Bộ ra sân"></div><span class="tag n">Combo chức năng</span><h3 style="margin-top:6px">Theo nhu cầu chơi</h3><p class="small">Gom áo, quần, phụ kiện theo tình huống: ra sân, mùa nóng, người mới chơi, bảo vệ khớp.</p></div>
+<div class="box"><div class="ph" style="aspect-ratio:16/10;margin-bottom:8px"><img src="tl06b.jpg" alt="Combo quà tặng"></div><span class="tag">Combo quà tặng</span><h3 style="margin-top:6px">Tăng giá trị cảm nhận</h3><p class="small">Tặng đồ dùng thật cho môn chơi thay vì giảm thẳng giá. Chỉ dùng vào ngày sale vì lãi thấp hơn.</p></div>
+<div class="box"><div class="ph" style="aspect-ratio:16/10;margin-bottom:8px"><img src="set3.jpg" alt="Combo số lượng"></div><span class="tag r">Combo số lượng</span><h3 style="margin-top:6px">Mua 2, mua bộ, mua theo đội</h3><p class="small">Áo đôi, 2 hộp tất, đồng phục CLB từ 10 áo. Kéo giá trị đơn lên mà lãi không giảm.</p></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">04 · Danh sách combo</span>
+<h2 class="st">12 combo theo cách Coolmate, đã tính lãi theo phí 2 sàn</h2>
+<div class="body"><div class="tw"><table><thead><tr><th>Nhóm</th><th>Combo</th><th>Giá lẻ</th><th>Giá combo</th><th>Lãi</th><th class="w">Dùng khi nào</th></tr></thead><tbody id="combo"></tbody></table></div>
+<p class="note">Giá giai đoạn 1 (T1–T3), tăng theo 2 đợt 1/4 và 1/7. Giá vốn của HERMOD cao hơn Coolmate, nên combo 3 áo không bán được 551k: ở 599k lãi chỉ còn 7,3%. Các dòng “cần tính” chờ giá vốn chân váy CV01 và vợt.</p></div>
+</section>
+
+<!-- 05 -->
+<section class="slide sec" id="p5"><div class="in"><span class="n">05</span><h2>Key &amp; lộ trình</h2><p class="sub">5 việc then chốt và 3 giai đoạn từ tháng 1 đến tháng 9/2027.</p></div><div class="ph"><img class="kb" src="ev8.jpg" alt="Sự kiện HERMOD"></div></section>
+
+<section class="slide">
+<span class="eyebrow">05 · Key tăng trưởng</span>
+<h2 class="st">5 việc quyết định 1,2 tỷ/tháng</h2>
+<div class="body"><div class="keys">
+<div class="box"><b>01</b><h3>Booking đúng KOC</h3><p class="small">5 KOC top mở đường ở T3 và các ngày sale, 450 KOC nhỏ đi theo bán đều. Không để vài KOC lớn chiếm quá nửa doanh thu như Coolmate (15 KOC = 56%).</p></div>
+<div class="box"><b>02</b><h3>Video phủ, live chốt</h3><p class="small">Video bán món lẻ giá dễ. Polo, combo, set bán bằng live: polo Coolmate bán 61–99% qua live.</p></div>
+<div class="box"><b>03</b><h3>Kênh tự bán mạnh</h3><p class="small">Kênh shop tự live đạt 20% doanh thu ở T9 (Coolmate 24,8%), không phụ thuộc hoàn toàn vào KOC.</p></div>
+<div class="box"><b>04</b><h3>Bán theo bộ</h3><p class="small">Combo + set ≥ 35% doanh thu, quà “[TẶNG TẤT]” trong tên mọi combo áo.</p></div>
+<div class="box"><b>05</b><h3>Bán theo thời tiết</h3><p class="small">KOC, nội dung và hàng đẩy đổi theo nhiệt độ từng miền mỗi tháng.</p></div>
+</div>
+<div class="strip" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="ph" style="aspect-ratio:3/2"><img src="ev2.jpg" alt=""></div><div class="ph" style="aspect-ratio:3/2"><img src="ev6.jpg" alt=""></div><div class="ph" style="aspect-ratio:3/2"><img src="ev9.jpg" alt=""></div><div class="ph" style="aspect-ratio:3/2"><img src="ev5.jpg" alt=""></div></div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">05 · Lộ trình</span>
+<h2 class="st">3 giai đoạn</h2>
+<div class="body"><div class="phase">
+<div><span class="m">T1 20 · T2 50 · T3 350 triệu</span><h3>Xây nền</h3><ul class="t14">
+<li>T1 đào tạo, mở 2 shop, đăng đủ toàn bộ sản phẩm công ty giao; sau 4 tuần kiểm tra lại 3 mã chủ lực theo số bán thật.</li>
+<li>T2 Tết. Đủ đội vận hành từ T3, livestream bắt đầu 1/3.</li>
+<li>Bán toàn quốc, 70–75% KOC booking ở miền Nam và miền Trung.</li>
+<li>Gửi mẫu cho 30 → 120 KOC, lấy 500 đánh giá 5 sao. Tuần đầu T3 mời 5 KOC top.</li>
+<li>Từ 1/3 live 6 tiếng/ngày trên cả 2 sàn. Áo đôi đón Tết và 14/2 bán bằng video.</li>
+<li>Mở 2 kênh vệ tinh: @hermod.pickleball, @hermod.aodoi.</li></ul></div>
+<div><span class="m">T4–T6 · 500 → 800 triệu/tháng</span><h3>Tăng tốc mùa hè</h3><ul class="t14">
+<li>Miền Bắc vào hè: mở booking KOC miền Bắc, nội dung mùa hè cả nước.</li>
+<li>Đẩy sát nách, ba lỗ, quần short, áo chống nắng.</li>
+<li>KOC nhỏ quay theo video bán tốt của KOC top.</li>
+<li>Tăng giá đợt 1 ngày 1/4: áo, quần, combo tăng 4–8%.</li>
+<li>Mở bán vợt và combo người mới chơi pickleball.</li>
+<li>KOL nghệ sĩ phủ nhận diện: 1 người ở T4, 1 người ở T6, khoảng 30 triệu/người.</li><li>200 → 300 KOC hoạt động. Ra BST Hè (sát nách, Coolmax).</li></ul></div>
+<div><span class="m">T7–T9 · 950 triệu → 1,2 tỷ/tháng</span><h3>Bứt phá và giữ lãi</h3><ul class="t14">
+<li>Dồn lực 7.7, 8.8, 9.9: live dài, voucher, combo.</li>
+<li>Bổ sung booking và livestream khi doanh thu tăng.</li><li>450 KOC hoạt động. KOC top live các ngày sale, ăn hoa hồng; 6.6 và 9.9 trả thêm phí giữ lịch.</li>
+<li>Combo + set lên 35% doanh thu, kênh shop tự live 20%.</li>
+<li>Áo phiên bản giải đấu mùa thu.</li>
+<li>Tăng giá đợt 2 ngày 1/7, lãi T9 đạt 14,7%.</li></ul></div>
+</div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">05 · Xây thương hiệu đa nền tảng</span>
+<h2 class="st">Sàn là nơi bán, thương hiệu là thứ giữ khách</h2>
+<p class="sub">Mục tiêu không dừng ở bán online. Mỗi kênh có một việc riêng, cùng dẫn khách về một thương hiệu HERMOD với cùng giá, cùng hình ảnh và cùng câu chuyện giải đấu.</p>
+<div class="body">
+<div class="c4" style="display:grid;gap:10px">
+<div class="box"><span class="tag n">Bán hàng</span><h3 style="margin-top:6px">TikTok Shop · Shopee</h3><p class="small">Doanh thu chính, đánh giá, dữ liệu khách. Mục tiêu 1,2 tỷ/tháng vào T9.</p></div>
+<div class="box"><span class="tag">Nội dung</span><h3 style="margin-top:6px">TikTok · Facebook · YouTube Shorts</h3><p class="small">Cùng 1 video đăng 3 nơi. Kênh @thoitrangthethaohermod là kênh chính của thương hiệu.</p></div>
+<div class="box"><span class="tag r">Cộng đồng</span><h3 style="margin-top:6px">Zalo OA · nhóm CLB</h3><p class="small">Giữ khách đã mua, báo hàng mới, nhận đơn đồng phục và đơn sỉ.</p></div>
+<div class="box"><span class="tag g">Offline</span><h3 style="margin-top:6px">Giải đấu · sân · đại lý</h3><p class="small">VTV Cup, Cup Glory, sân pickleball và cửa hàng thể thao là nơi khách chạm tay vào sản phẩm.</p></div>
+</div>
+<div class="c2" style="display:grid;gap:12px">
+<div class="box"><h3>Quy tắc chung cho mọi kênh</h3><ul class="t14">
+<li><b>Một giá bán lẻ:</b> giá trên sàn, web và đại lý giống nhau. Đại lý không bán thấp hơn giá sàn.</li>
+<li><b>Một bộ hình ảnh:</b> logo, màu navy–đỏ, ảnh mẫu, tem công nghệ vải.</li>
+<li><b>Một câu chuyện:</b> “đồ thi đấu của giải VTV Cup, mặc đẹp ra phố”.</li></ul></div>
+<div class="box"><h3>Đo thương hiệu, không chỉ đo doanh thu</h3><ul class="t14">
+<li>Lượt tìm “hermod” trên Shopee và TikTok mỗi tháng.</li>
+<li>Follow kênh TikTok shop và Zalo OA.</li>
+<li>Tỷ lệ khách mua lại trong 90 ngày.</li>
+<li>Số điểm bán offline và đơn sỉ mỗi tháng.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">05 · Doanh số sỉ và đối tác offline</span>
+<h2 class="st">Online tạo uy tín, offline nhân doanh số</h2>
+<p class="sub">Khi shop có đánh giá và doanh số trên sàn, các sân pickleball, CLB và cửa hàng thể thao dễ nhận hàng hơn. Doanh số sỉ là phần cộng thêm, chưa tính vào mục tiêu 1,2 tỷ/tháng trên 2 sàn.</p>
+<div class="body c64">
+<div class="tw"><table><thead><tr><th>Giai đoạn</th><th class="w">Việc làm</th><th class="w">Đối tác</th><th class="w">Mục tiêu</th></tr></thead><tbody>
+<tr><td><b>T1–T3</b></td><td class="w">Xây đánh giá, video, hình ảnh. Làm bộ hồ sơ đại lý: bảng giá sỉ, chính sách đổi trả, ảnh, số liệu bán trên sàn.</td><td class="w">CLB tại các giải HERMOD tài trợ</td><td class="w">10 đơn đồng phục CLB</td></tr>
+<tr><td><b>T4–T6</b></td><td class="w">Mở chính sách đại lý và cộng tác viên tại sân. Kệ trưng bày nhỏ: áo, tất, bóng, vợt. Mã giảm giá riêng cho từng sân.</td><td class="w">Sân pickleball, cửa hàng thể thao ở Hà Nội, TP.HCM, Đà Nẵng</td><td class="w">20 điểm bán</td></tr>
+<tr><td><b>T7–T9</b></td><td class="w">Mở rộng đại lý theo vùng. Nhận đơn đồng phục doanh nghiệp, giải đấu phong trào. Ghép đơn sỉ vào mùa giải.</td><td class="w">Đại lý tỉnh, doanh nghiệp, ban tổ chức giải</td><td class="w">50 điểm bán, đơn sỉ đều mỗi tháng</td></tr>
+</tbody></table></div>
+<div class="col">
+<div class="box"><h3>Giữ giá cho cả 2 kênh</h3><ul class="t14">
+<li>Đại lý nhận chiết khấu trên giá bán lẻ thống nhất, bán đúng giá sàn.</li>
+<li>Mã sỉ khác mã sàn (màu riêng, in logo CLB) để không giẫm chân nhau.</li>
+<li>Đơn sỉ đi thẳng từ xưởng, không qua kho sàn, nên không tốn phí sàn.</li></ul></div>
+<div class="box nv"><h3>Vì sao làm được</h3><p class="t14">HERMOD có xưởng 100 công nhân và đã tài trợ giải lớn. Đơn đồng phục và đơn sỉ không mất 25–30% phí sàn như đơn online.</p></div>
+<p class="note">Mức chiết khấu đại lý chốt theo giá vốn từng mã.</p>
+</div>
+</div>
+</section>
+
+<!-- 06 -->
+<section class="slide sec" id="p6"><div class="in"><span class="n">06</span><h2>Doanh thu, chi phí, lợi nhuận</h2><p class="sub">Các số chi phí là dự toán, sẽ điều chỉnh theo thực tế và thống nhất với Ban Giám đốc. T1 xây nền 20 triệu, T2 Tết 50 triệu, T3 mời KOC top, T4 và T6 mời KOL nghệ sĩ, từ T4 có lãi. Vốn cần chuẩn bị 68,6 triệu, hoàn vốn khoảng 6/6.</p></div><div class="ph"><img class="kb" src="ev7.jpg" alt="Đội HERMOD"></div></section>
+
+<section class="slide">
+<span class="eyebrow">06 · Doanh thu</span>
+<h2 class="st">5,6 tỷ trong 9 tháng: T1 xây nền, T2 Tết, T4 và T6 đầu tư nhận diện</h2>
+<p class="sub">TikTok chiếm 40% lúc đầu, giảm về 30% ở tháng 9. Shopee lên 70%. Số dưới mỗi cột là lãi công ty của tháng (triệu đồng).</p>
+<div class="body"><div><div class="rev" id="rev"></div><div class="xl" id="xl"></div>
+<div class="lg"><span><i style="background:var(--orange)"></i>Shopee</span><span><i style="background:var(--navy)"></i>TikTok Shop</span><span>Đơn vị: triệu đồng</span></div><p class="note" style="margin-top:12px">Các khoản chi phí trong kế hoạch là dự toán để cùng định hướng. Khi triển khai, chi phí có thể thay đổi theo thị trường, chính sách của sàn và kết quả bán thực tế. Mọi khoản phát sinh hoặc điều chỉnh sẽ được báo cáo và thống nhất với Ban Giám đốc trước khi thực hiện.</p></div></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">06 · Kế hoạch tăng giá</span>
+<h2 class="st">Tăng giá 2 đợt, mỗi đợt không quá 8%</h2>
+<p class="sub">Giai đoạn 1 (T1–T3) giữ giá hiện tại để vào thị trường. Đợt 1 ngày 1/4 (đầu quý 2, cả nước vào mùa nóng), đợt 2 ngày 1/7 (đầu quý 3, cao điểm hè). Phí sàn dự kiến còn tăng, nên tăng giá vừa để lấy thêm lãi vừa để có phần đệm khi sàn tăng phí. Chỉ tăng áo, quần, BST CR04 và combo. Giữ nguyên tầng 1 và áo ba lỗ 98k để vẫn kéo được khách mới.</p>
+<div class="body c64" style="grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)">
+<div class="tw"><table><thead><tr><th>Sản phẩm</th><th>T1–T3</th><th>Từ 1/4</th><th>Từ 1/7</th><th>Lãi T1–T3</th><th>Lãi từ 1/4</th><th>Lãi từ 1/7</th><th>Lãi/đơn từ 1/7</th></tr></thead><tbody id="rise"></tbody></table></div>
+<div class="col">
+<div class="c2" style="display:grid;gap:10px">
+<div class="box"><b class="big o">~+136 tr</b><p class="small">lãi thêm T4–T9, nếu vẫn giữ doanh thu mục tiêu</p></div>
+<div class="box"><b class="big r">14,7%</b><p class="small">lãi công ty T9 (nếu không tăng giá: khoảng 10,9%)</p></div>
+</div>
+<p class="note">Sau 2 đợt, TL06 lên 305k, CL02 275k, vẫn nằm trong vùng 200–350k của thương hiệu tầm trung (Kappa 216–346k). Bảng số giả định giữ doanh thu mục tiêu: số đơn ít hơn khoảng 5–9%, giá trị đơn bình quân tăng tương ứng.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">06 · Tăng giá an toàn</span>
+<h2 class="st">Tăng giá mà không mất khách, và có đệm khi sàn tăng phí</h2>
+<div class="body c2">
+<div class="warnbox"><h3>Nếu sàn tăng phí</h3><p class="t14">Mỗi 1 điểm % phí sàn tăng thêm làm lãi giảm khoảng 1 điểm %. Đợt 1 bù được khoảng 1,9 điểm, đợt 2 thêm khoảng 1,9 điểm. Nếu phí tăng thêm 2 điểm % từ quý 3, lãi T9 còn khoảng 12,7%. Khi đó cần thêm 1 đợt tăng giá vào tháng 10.</p></div>
+<div class="box"><h3>6 nguyên tắc khi tăng giá</h3><ul class="t14">
+<li>Báo trước 7 ngày trên live và video: “giá mới từ 1/4”, để kéo đơn cuối tháng 3.</li>
+<li>Mỗi đợt có một nâng cấp khách nhìn thấy: màu mới, tem công nghệ vải, túi đựng.</li>
+<li>Combo tăng ít hơn hàng lẻ, để khách chuyển sang mua combo.</li>
+<li>Không nâng giá ảo trước ngày sale để rồi giảm: sàn phạt và khách mất tin.</li>
+<li>Báo cho KOC: hoa hồng tính trên giá mới, nên KOC được nhiều hơn.</li>
+<li>Theo dõi 2 tuần sau mỗi đợt. Mã nào tỷ lệ chốt đơn giảm quá 15% thì lùi 1 nấc giá (−10k).</li></ul></div>
+</div>
+</section>
+
+<section class="slide" id="tinh-gia">
+<span class="eyebrow">06 · Công cụ tính giá</span>
+<h2 class="st">Mọi giá trong kế hoạch đều tính từ file giá 2 sàn</h2>
+<p class="sub">Khi đổi giá vốn, tăng giá đợt 1/4 và 1/7, hoặc sàn đổi phí, bấm vào trang tính giá để ra giá bán mới và lãi mỗi đơn trên TikTok Shop và Shopee.</p>
+<div class="body c2">
+<div class="col">
+<a class="btn" href="https://claude.ai/artifact/2HqBKDLEUL98VuSEoXZjDY" target="_blank" rel="noopener"><b>Mở trang tính giá TikTok Shop &amp; Shopee</b><span>Nhập giá vốn, chọn ngành hàng, xem giá bán và lãi từng sàn</span></a>
+<a class="btn alt" href="https://docs.google.com/spreadsheets/d/1QciGLEMurCjswbOhjbd2u4LI1Jh3noa52xtGzEZ7XKE" target="_blank" rel="noopener"><b>Mở file giá bán 2 sàn (Google Sheet)</b><span>Tab Giá bán 2 sàn · Chi phí chi tiết · Cài đặt &amp; công thức</span></a>
+<div class="box"><h3>Cài đặt HERMOD đã chốt</h3><ul class="t14">
+<li>Công ty nên thuế 0%. Cả 2 sàn là shop thường.</li>
+<li>Lãi mục tiêu: quần áo 15%, phụ kiện tối thiểu 10%.</li>
+<li>Quảng cáo 10% · vận hành 8% · hoàn hủy 2% · SFR 1.620đ.</li>
+<li>Liên kết KOC: TikTok 8%, Shopee 6%.</li>
+<li>Đóng gói: tất 1.000đ, hàng khác 2.000đ.</li>
+<li>Làm tròn: dưới 100k lên hàng nghìn, từ 100k về số gần nhất có đuôi 5.000.</li></ul></div>
+</div>
+<div class="col">
+<div class="tw"><table><thead><tr><th>Phí sàn</th><th>TikTok Shop</th><th>Shopee</th></tr></thead><tbody>
+<tr><td>Phí cố định ngành</td><td>15%</td><td>16,5%</td></tr>
+<tr><td>Phí thanh toán, dịch vụ</td><td>6% + 5%</td><td>6% + 5,5% (tối đa 50.000đ)</td></tr>
+<tr><td>Phí mỗi đơn</td><td>3.000đ + 1.620đ</td><td>3.000đ + 2.700đ</td></tr>
+</tbody></table></div>
+<div class="tw"><table><thead><tr><th>Ví dụ: áo TL06</th><th>T1–T3</th><th>Từ 1/4</th><th>Từ 1/7</th></tr></thead><tbody>
+<tr><td>Giá bán 2 sàn</td><td>265.000đ</td><td>285.000đ</td><td>305.000đ</td></tr>
+<tr><td>Lãi/đơn bình quân</td><td>41.338đ</td><td>51.346đ</td><td>61.354đ</td></tr>
+<tr><td>Lãi %</td><td>15,6%</td><td>18,0%</td><td>20,1%</td></tr>
+</tbody></table></div>
+<p class="note">Lãi bình quân tính theo tỷ lệ 40% đơn TikTok, 60% đơn Shopee.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">06 · 3 tháng đầu và điểm hoàn vốn</span>
+<h2 class="st">Bỏ vốn 69 triệu đến hết T3, hoàn vốn khoảng 6/6</h2>
+<p class="sub">T1 cam kết 20 triệu: tháng đào tạo, xây nền, có nghỉ Tết dương lịch và cận Tết âm lịch. T2 cam kết 50 triệu: Tết Đinh Mùi (mùng 1 là 6/2), sàn gần như dừng giao hàng 1 tuần. Từ T3 mới ra doanh số tốt. T3 đủ đội vận hành và mời 5 KOC top, nên lỗ cộng dồn nhiều nhất ở cuối T3.</p>
+<div class="body c2">
+<div class="col">
+<div class="box"><span class="tag n">T1 · Đào tạo, xây nền · 20 triệu</span><p class="t14" style="margin-top:6px">Mở 2 shop, đăng đủ toàn bộ sản phẩm công ty giao, quay video và ảnh, đào tạo đội. Đội hiện có tập live mỗi ngày 2 tiếng. Gửi mẫu cho 30 KOC đầu tiên.</p></div>
+<div class="box"><span class="tag">T2 · Tết · 50 triệu · làm thực tế nửa tháng</span><p class="t14" style="margin-top:6px">Bán quà Tết đến khoảng 3/2, nghỉ Tết, đội vào việc lại sau Tết: thời gian làm thực tế chỉ khoảng nửa tháng, nên KOC mới và video đều tính một nửa (45 KOC thay vì 60). Chưa có livestream. Bổ sung content và booking sau Tết.</p></div>
+<div class="box"><span class="tag r">T3 · Ra doanh số · 350 triệu</span><p class="t14" style="margin-top:6px">Bổ sung livestream và kho từ 1/3, live 6 tiếng/ngày trên cả 2 sàn, 120 KOC nhỏ. Tuần đầu tháng 3, 5 KOC top live và đăng video, ăn hoa hồng 12%; trả phí giữ lịch 32 triệu. Trước phí KOC top và cố vấn lãi 15,5 triệu; sau khi trừ còn lỗ 24,8 triệu.</p></div>
+</div>
+<div class="col">
+<div class="tw"><table><thead><tr><th>Tháng</th><th>Doanh thu</th><th>Hòa vốn</th><th>Nhân sự (ước)</th><th>Lãi</th><th>Cộng dồn</th></tr></thead><tbody>
+<tr><td>T1</td><td>20</td><td>169</td><td>24,0</td><td class="neg">−27,3</td><td class="neg">−27,3</td></tr>
+<tr><td>T2</td><td>50</td><td>139</td><td>18,8</td><td class="neg">−16,5</td><td class="neg">−43,8</td></tr>
+<tr><td>T3</td><td>350</td><td>467</td><td>58,0</td><td class="neg">−24,8</td><td class="neg">−68,6</td></tr>
+<tr><td>T4</td><td>500</td><td>488</td><td>59,2</td><td class="pos">2,5</td><td class="neg">−66,1</td></tr>
+<tr><td>T5</td><td>650</td><td>366</td><td>64</td><td class="pos">58,1</td><td class="neg">−8,0</td></tr>
+</tbody></table></div>
+<div class="warnbox"><h3>Vốn cần chuẩn bị: 68,6 triệu</h3><p class="t14">Lỗ nhiều nhất ở cuối T3. T4 vừa đủ hòa vốn vì mời 1 KOL nghệ sĩ, đầu T6 lấy lại đủ vốn (khoảng 6/6). Nút phanh: sau tuần đầu T3, KOC top nào bán dưới 5 triệu doanh thu mỗi buổi live thì thay bằng người dự bị.</p></div>
+<p class="small">Đây là số dự toán, có thể điều chỉnh trong quá trình triển khai; mọi thay đổi sẽ được báo cáo và thống nhất với Ban Giám đốc trước. Đơn vị: triệu đồng. Hòa vốn = doanh thu để lãi tháng bằng 0, đã tính chi phí nhân sự, marketing thêm, phí KOC top và cố vấn.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">06 · Tiền lãi cộng dồn</span>
+<h2 class="st">Bỏ vốn 68,6 triệu, đến khoảng 6/6 là lấy lại đủ</h2>
+<p class="sub">Mỗi cột là tổng lãi (lỗ) cộng từ T1 đến hết tháng đó. Ví dụ T3: −27,3 − 16,5 − 24,8 = −68,6 triệu. Cột đỏ: còn đang lỗ. Cột xanh: đã lấy lại vốn và bắt đầu có lãi.</p>
+<div class="body c64">
+<div><svg id="cum" viewBox="0 0 640 280" role="img" aria-label="Lãi cộng dồn theo tháng" style="width:100%;height:auto"></svg>
+<div class="tw" style="margin-top:10px"><table><thead><tr><th>Triệu đồng</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>T5</th><th>T6</th><th>T7</th><th>T8</th><th>T9</th></tr></thead><tbody id="cumt"></tbody></table></div></div>
+<div class="col">
+<div class="c2" style="display:grid;gap:10px">
+<div class="box"><b class="big r">68,6 tr</b><p class="small">vốn cần bỏ trước (lỗ nhiều nhất, cuối T3)</p></div>
+<div class="box"><b class="big">~6/6</b><p class="small">ngày lấy lại đủ vốn</p></div>
+<div class="box"><b class="big o">481,7 tr</b><p class="small">tổng lãi 9 tháng</p></div>
+<div class="box"><b class="big">8,6%</b><p class="small">lãi trên doanh thu 5,6 tỷ</p></div>
+</div>
+<div class="box"><h3>Vì sao đầu T6 mới hoàn vốn</h3><p class="t14">T1–T3 doanh thu còn thấp trong khi đã có đủ đội vận hành. KOL nghệ sĩ 60 triệu (T4 và T6) là tiền xây nhận diện, không mang doanh thu ngay.</p></div>
+<p class="note">Đây là số dự toán, có thể điều chỉnh trong quá trình triển khai; mọi thay đổi sẽ được báo cáo và thống nhất với Ban Giám đốc trước. Chỉ tính lãi lỗ. Chưa tính vốn lưu động (tiền sàn trả chậm, tiền nhập hàng từ xưởng), nên chuẩn bị thêm ngoài 68,6 triệu.</p>
+</div>
+</div>
+</section>
+
+<!-- 07 -->
+<section class="slide sec" id="p7"><div class="in"><span class="n">07</span><h2>Chiến lược nội dung</h2><p class="sub">Cho khách thấy áo mát thật, mặc đẹp được ra phố, và người chơi thật đang mặc.</p></div><div class="ph"><img class="kb" src="tl06b.jpg" alt="Áo đôi TL06"></div></section>
+
+<section class="slide">
+<span class="eyebrow">07 · Tuyến nội dung</span>
+<h2 class="st">4 tuyến video trên kênh shop</h2>
+<div class="body c2">
+<div id="mix"></div>
+<div class="col">
+<div class="box"><h3>Sản lượng</h3><ul class="t14"><li><b>Video gốc:</b> 2 content × 40–50 video/tháng = 80–100 video quay mới.</li><li><b>AI nhân bản:</b> từ suộc có sẵn, AI dựng thêm 20–50 video/ngày (600–1.500 video/tháng). Đăng Shopee Video và các kênh ngoài sàn (TikTok, Facebook Reels, YouTube Shorts) để kéo traffic về shop.</li><li><b>Video của KOC:</b> khoảng 90 video ở T1, khoảng 1.350 video ở T9 (450 KOC × 3 video).</li></ul><p class="small" style="margin-top:6px">Mỗi bản nhân phải khác nhau về đoạn mở đầu, cảnh cắt, chữ, giọng đọc và nhạc. Sàn hạn chế hiển thị video trùng lặp.</p></div>
+<div class="box"><h3>Tiêu chuẩn mỗi video</h3><ul class="t14">
+<li>3 giây đầu có hành động hoặc câu hỏi: “38 độ mặc áo này có bết không?”</li>
+<li>Thấy rõ vải và chi tiết trong 10 giây đầu.</li>
+<li>Có người thật đang chơi, đang đổ mồ hôi.</li>
+<li>Kết thúc bằng giá, combo và lời mời bấm giỏ hàng.</li>
+<li>Dài 20–45 giây, quay dọc 9:16.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">07 · Mini campaign</span>
+<h2 class="st">Insight + công năng + series, đổi theo mùa</h2>
+<div class="body c3">
+<div class="box"><div class="ph" style="aspect-ratio:4/3;margin-bottom:8px"><img src="tl06c.jpg" alt="Áo đôi TL06"></div><span class="tag r">T1–T2 · Tết, 14/2</span><h3 style="margin-top:6px">“Áo đôi ra sân”</h3><p class="small"><b>Insight:</b> cặp đôi, vợ chồng chơi pickleball, cầu lông cùng nhau. <b>Công năng:</b> áo TL06 Coollite cùng mẫu nam nữ. <b>Series:</b> 1 cặp đôi, 1 sân, mỗi tập 1 thử thách.</p></div>
+<div class="box"><div class="ph" style="aspect-ratio:4/3;margin-bottom:8px"><img src="cl02b.jpg" alt="Áo CL02"></div><span class="tag">T3–T8 · Mùa nóng</span><h3 style="margin-top:6px">“38 độ vẫn ra sân”</h3><p class="small"><b>Insight:</b> trời nóng, áo bết mồ hôi, ngại ra sân. <b>Công năng:</b> Coollite, Climacool thoáng, nhanh khô. <b>Series:</b> đo nhiệt độ áo dưới nắng trưa, so sánh với áo cotton.</p></div>
+<div class="box"><div class="ph" style="aspect-ratio:4/3;margin-bottom:8px"><img src="cr04b.jpg" alt="Áo CR04"></div><span class="tag n">Quanh năm</span><h3 style="margin-top:6px">“Từ sân ra phố”</h3><p class="small"><b>Insight:</b> đồ thể thao thường thô, không mặc đi chơi được. <b>Công năng:</b> form polo, màu đẹp. <b>Series:</b> 1 bộ đồ mặc cả ngày, sáng ra sân, chiều đi làm, tối cà phê.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">07 · Hành trình người chơi</span>
+<h2 class="st">Mỗi giai đoạn chơi cần một bộ hàng khác nhau</h2>
+<p class="sub">Dùng để chọn sản phẩm cho video, combo và bán kèm. Khách mua lần đầu ở tầng 1, quay lại mua tầng 2, rồi nâng lên vợt và BST mới.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Giai đoạn</th><th class="w">Nhu cầu</th><th class="w">Sản phẩm chủ lực</th><th class="w">Bán kèm ngay</th><th class="w">Mua tiếp sau</th></tr></thead><tbody id="journey"></tbody></table></div></div>
+</section>
+
+<!-- 08 -->
+<section class="slide sec" id="p8"><div class="in"><span class="n">08</span><h2>Booking &amp; livestream</h2><p class="sub">KOC bán hàng theo hoa hồng, KOL nghệ sĩ phủ nhận diện, ngân sách và lịch live.</p></div><div class="ph"><img class="kb" src="ev9.jpg" alt="Trận đấu pickleball"></div></section>
+
+<section class="slide">
+<span class="eyebrow">08 · Booking</span>
+<h2 class="st">Hợp tác bằng hoa hồng là chính: 5 KOC top mở đường, KOC nhỏ đi theo</h2>
+<p class="sub">Tháng 3 trời đã nóng ở miền Nam, miền Trung, shop đã có đánh giá và video. Tuần đầu tháng 3 mời 5 KOC top cùng live và đăng video để tạo sóng doanh số. KOC nhỏ quay theo đúng kịch bản và mã sản phẩm bán tốt của KOC top, ăn hoa hồng đã có trong giá.</p>
+<div class="body"><div class="layer">
+<div class="box"><span class="tag r">Lớp 1 · KOC top</span><h3 style="margin-top:6px">5 KOC top</h3><p class="small">Hoa hồng 12% trên đơn họ bán (mức tối đa; thường là 8% TikTok, 6% Shopee). Phí cứng chỉ là 8 triệu giữ lịch/người ở tuần đầu T3, 6.6 và 9.9.</p></div>
+<div class="box"><span class="tag n">Lớp 2 · Đi theo</span><h3 style="margin-top:6px">KOC nhỏ</h3><p class="small">120 KOC ở T3, 450 ở T9. Nhận mẫu, ăn hoa hồng, quay theo video bán tốt của KOC top. Ưu tiên KOC biết live: được nhận mẫu mới trước và dự thưởng đua top.</p></div>
+<div class="box"><span class="tag n">Lớp 3 · Cộng đồng</span><h3 style="margin-top:6px">CLB và người chơi</h3><p class="small">VĐV, CLB tại các giải HERMOD tài trợ. Mỗi CLB có mã giảm giá riêng, nhóm Zalo chung, mỗi tháng đua top doanh số.</p></div>
+<div class="box"><span class="tag">Lớp 4 · Ngày sale</span><h3 style="margin-top:6px">Live cùng lúc</h3><p class="small">Shop live 12 tiếng, KOC top và KOC nhỏ live xen kẽ giờ với shop. Dồn voucher và combo vào các phiên này.</p></div>
+</div>
+<div class="box"><h3>Shopee chiếm 70% doanh thu: booking riêng cho Shopee</h3><p class="t14">70% KOC Shopee lấy từ Shopee Video và Shopee Live, 30% từ Facebook và TikTok gắn link Shopee. Mỗi người booking liên hệ ít nhất 30 KOC/ngày, mỗi tháng thêm khoảng 60 KOC hoạt động. Tiêu chí: từ 1.000 follow, mỗi KOC đăng 1–3 video có link sản phẩm.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">08 · 5 KOC top đề xuất</span>
+<h2 class="st">KOC bán đồ thể thao giỏi nhất, không bán thương hiệu riêng</h2>
+<p class="sub">Kalodata (KaloPilot), nhà sáng tạo cá nhân bán đồ thể thao trên TikTok Việt Nam, 90 ngày 29/09–27/12/2026. Dưới mỗi người ghi giá phí cứng thị trường để so sánh với cách trả hoa hồng.</p>
+<div class="body">
+<div class="kocs">
+<div class="kc"><img src="koc_quando.jpg" alt="Quân Đỗ"><b>Quân Đỗ</b><span class="h">@quandooo98</span><p><b>476k</b> follow · <b>14,25 tỷ</b>/90 ngày · live 88%</p><p class="sm">Đã bán: ECKO UNLTD, Kappa</p><p class="sm"><b>Vai trò:</b> live chốt đơn lớn, đẩy combo</p><span class="fee">HH 12% + 8 tr giữ lịch</span><span class="h">phí cứng thị trường ~25 tr/live</span></div>
+<div class="kc"><div class="av">VT</div><b>Võ Thảo review</b><span class="h">@vothaochuyendotap</span><p><b>98k</b> follow · <b>4,93 tỷ</b>/90 ngày · live 93%</p><p class="sm">Đã bán: SEY ACTIVE, PROWIN</p><p class="sm"><b>Vai trò:</b> review đồ tập, khách nam nữ</p><span class="fee">HH 12% + 8 tr giữ lịch</span><span class="h">phí cứng thị trường ~10 tr/live</span></div>
+<div class="kc"><img src="koc_taofit.jpg" alt="Táo Fit"><b>Táo Fit</b><span class="h">@taofitness.hehe</span><p><b>115k</b> follow · <b>3,26 tỷ</b>/90 ngày · live 72%</p><p class="sm">Đã bán: OWN ME, MIDORI SPORT</p><p class="sm"><b>Vai trò:</b> gym, fitness: áo CL02, quần SQ03</p><span class="fee">HH 12% + 8 tr giữ lịch</span><span class="h">phí cứng thị trường ~12 tr/live</span></div>
+<div class="kc"><img src="koc_thuybi.jpg" alt="Thuỳ Bi"><b>Thuỳ Bi</b><span class="h">@thuybifit68</span><p><b>25k</b> follow · <b>1,96 tỷ</b>/90 ngày · live 99,5%</p><p class="sm">Đã bán: UNIQ Fit (đồ nữ)</p><p class="sm"><b>Vai trò:</b> khách nữ: áo nữ, set váy</p><span class="fee">HH 12% + 8 tr giữ lịch</span><span class="h">phí cứng thị trường ~5 tr/live</span></div>
+<div class="kc"><img src="koc_vitme.jpg" alt="Vịt mê Pickleball"><b>Vịt mê Pickleball</b><span class="h">@vit.mepick</span><p><b>16k</b> follow · <b>2,16 tỷ</b>/90 ngày · video 96%</p><p class="sm">Đã bán: HighPicks, Soxter</p><p class="sm"><b>Vai trò:</b> người chơi pickleball: TL06, CR04</p><span class="fee">HH 12%, không phí cứng</span><span class="h">phí cứng thị trường ~6 tr/video</span></div>
+</div>
+<div class="c64" style="display:grid;gap:12px;margin-top:12px">
+<div class="box"><h3>Dự bị nếu KOC top từ chối hoặc bán kém</h3><div class="sub5">
+<span><img src="koc_minhchien.jpg" alt="">Minh Chiến · video 3,61 tỷ</span>
+<span><img src="koc_halam.jpg" alt="">Hà Lam · video 2,73 tỷ</span>
+<span><img src="koc_nhinhi.jpg" alt="">Nhi Nhi · đồ nữ 2,02 tỷ</span>
+<span><img src="koc_thanhtran.jpg" alt="">Thành Trần · pickleball 2,11 tỷ</span>
+<span><i class="av sm2">MT</i>Mạnh Tuyền Mi Pếck · pickleball 3,43 tỷ</span></div></div>
+<div class="col">
+<p class="note">Không mời CHÂU SIÊNG NĂNG REVIEW và Quang hiển 14: doanh số cao nhưng bán thương hiệu riêng, là đối thủ trực tiếp. Ai chỉ nhận phí cứng thì thay bằng người dự bị chịu nhận hoa hồng. Ai bán dưới 5 triệu doanh thu mỗi buổi live thì không mời lại.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">08 · KOL nghệ sĩ phủ nhận diện</span>
+<h2 class="st">1–2 nghệ sĩ chơi pickleball thật, để người ta biết tên HERMOD</h2>
+<p class="sub">KOC top và KOC nhỏ lo bán hàng bằng hoa hồng. KOL nghệ sĩ lo cho người ta biết đến thương hiệu, nên trả phí cứng. Chưa chốt người, sẽ chọn theo tiêu chí dưới đây và theo báo giá thực tế.</p>
+<div class="body c64">
+<div class="c2" style="display:grid;gap:12px">
+<div class="box" style="border-top:5px solid var(--red)"><span class="tag r">T4 · khởi động mùa hè, cùng đợt tăng giá 1/4</span><h3 style="margin-top:8px">Nghệ sĩ 1</h3><ul class="t14"><li><b>Vai trò:</b> gương mặt áo nữ, set váy, BST Hè.</li><li><b>Gói:</b> 1–2 video TikTok, 1 bộ ảnh, quyền dùng ảnh trên sàn và quảng cáo.</li></ul><span class="pill warn">Khoảng 30 triệu</span></div>
+<div class="box" style="border-top:5px solid var(--navy)"><span class="tag n">T6 · trước 6.6 và mùa giải hè</span><h3 style="margin-top:8px">Nghệ sĩ 2</h3><ul class="t14"><li><b>Vai trò:</b> đồ ra sân, áo đôi theo dịp.</li><li><b>Gói:</b> 1–2 video TikTok, 1 bộ ảnh, quyền dùng ảnh trên sàn và quảng cáo.</li></ul><span class="pill warn">Khoảng 30 triệu</span></div>
+</div>
+<div class="col">
+<div class="box"><h3>Tiêu chí chọn</h3><ul class="t14"><li>Diễn viên, ca sĩ, người mẫu đang chơi pickleball, tennis hoặc cầu lông thật.</li><li>Hình ảnh khỏe, trẻ, hợp khách 25–44 tuổi.</li><li>Không đang làm đại sứ cho hãng đồ thể thao khác.</li></ul></div>
+<div class="box nv"><h3>Cách làm cho rẻ và thật</h3><ul class="t14"><li>Mời thi đấu ở giải HERMOD tài trợ, mặc đồ HERMOD trên sân, quay video ngay tại sân.</li><li>KOL nghệ sĩ không cần bán. KOC top và KOC nhỏ cắt ghép, quay theo để bán.</li></ul></div>
+<p class="note">Mức phí là dự toán, chốt theo báo giá thực tế và thống nhất với Ban Giám đốc trước khi ký. Nội dung trả phí phải ghi rõ là quảng cáo.</p>
+</div>
+</div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">08 · Ngân sách</span>
+<h2 class="st">KOC top 126 triệu, chủ yếu theo hoa hồng; KOL nghệ sĩ 60 triệu phủ nhận diện</h2>
+<p class="sub">Quỹ quảng cáo 10% đã có trong giá. Từ T3 tách tối đa 3% doanh thu cho KOC top, phần còn lại cho GMV Max. Phần hoa hồng thưởng thêm của KOC top (từ 8%/6% lên 12%) lấy từ quỹ quảng cáo. Giả định KOC top bán khoảng 10% doanh thu từ T3. Phí cứng 8 triệu giữ lịch cho mỗi người trong 4 người live, ở tuần đầu T3, 6.6 và 9.9 (32 triệu mỗi đợt). Bán ít thì trả ít. KOL nghệ sĩ trả phí cứng, trừ thẳng vào lãi: 1 nghệ sĩ ở T4, 1 nghệ sĩ ở T6, khoảng 30 triệu/người. Hoa hồng KOC đã có trong giá, mẫu gửi KOC nằm trong 8% vận hành.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Triệu đồng</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>T5</th><th>T6</th><th>T7</th><th>T8</th><th>T9</th><th>Cộng</th></tr></thead><tbody id="budget"></tbody></table></div><p class="note" style="margin-top:12px">Các khoản chi phí trong kế hoạch là dự toán để cùng định hướng. Khi triển khai, chi phí có thể thay đổi theo thị trường, chính sách của sàn và kết quả bán thực tế. Mọi khoản phát sinh hoặc điều chỉnh sẽ được báo cáo và thống nhất với Ban Giám đốc trước khi thực hiện.</p></div>
+</section>
+
+<section class="slide">
+<span class="eyebrow">08 · Livestream</span>
+<h2 class="st">Shop live 6 tiếng mỗi ngày trên cả 2 sàn, ngày sale live 12 tiếng</h2>
+<p class="sub">Một host phát cùng lúc lên TikTok Shop và Shopee (2 máy, 2 màn hình bình luận). Khoảng 186 giờ live mỗi tháng. Mục tiêu T9: live của shop tạo 20% doanh thu, tức 240 triệu, khoảng 1,3 triệu mỗi giờ.</p>
+<div class="body c3">
+<div class="box"><span class="tag n">T1–T2</span><h3 style="margin-top:6px">Tập live, chưa có host</h3><ul class="t14"><li>Content và vận hành tập live mỗi ngày 2 tiếng (T2 chỉ nửa tháng sau Tết).</li><li>Mỗi buổi 2–3 sản phẩm, thử khung giờ, combo, voucher.</li></ul></div>
+<div class="box"><span class="tag">T3–T6</span><h3 style="margin-top:6px">Live 6 tiếng mỗi ngày</h3><ul class="t14"><li>Ca trưa 11–14h, ca tối 19–22h.</li><li>Ngày 3.3, 4.4, 5.5, 6.6: live 12 tiếng, chia ca giữa các host.</li><li>KOC top và KOC nhỏ live xen kẽ giờ với shop.</li><li>Live tại sân trong các giải HERMOD tài trợ.</li></ul></div>
+<div class="box"><span class="tag r">T7–T9</span><h3 style="margin-top:6px">Ngày sale live gấp đôi</h3><ul class="t14"><li>Ngày thường 6 tiếng, 7.7, 8.8, 9.9 live 12 tiếng.</li><li>KOC top live cùng ngày sale, ăn hoa hồng.</li><li>Quảng cáo lại cho người đã xem, đã thả tim.</li><li>Đo: người xem, tỉ lệ chốt, doanh thu mỗi giờ.</li></ul></div>
+</div>
+</section>
+
+<!-- 09 -->
+<section class="slide sec" id="p9"><div class="in"><span class="n">09</span><h2>Nhân sự &amp; vận hành</h2><p class="sub">Vị trí cần có theo giai đoạn và lịch ngày sale.</p></div><div class="ph"><img class="kb" src="ev5.jpg" alt="Giải pickleball"></div></section>
+
+<section class="slide">
+<span class="eyebrow">09 · Nhân sự</span>
+<h2 class="st">Đội vận hành dự kiến 8–10 người khi doanh thu lên 1 tỷ/tháng</h2>
+<p class="sub">Đây là đề xuất vị trí cần có để tính chi phí trong kế hoạch. Số người, tuyển dụng và lương do công ty quyết định theo doanh thu thực tế.</p>
+<div class="body"><div class="tw"><table><thead><tr><th>Vị trí</th><th>Cần có từ</th><th class="w">Việc chính</th></tr></thead><tbody>
+<tr><td>Vận hành</td><td>T1 (đã có)</td><td class="w">Đăng sản phẩm, khuyến mãi, quảng cáo 2 sàn, chăm sóc khách</td></tr>
+<tr><td>Content</td><td>T1 (đã có), thêm sau Tết</td><td class="w">Kịch bản, quay dựng, ảnh sản phẩm, video AI</td></tr>
+<tr><td>Booking</td><td>T1 (đã có), thêm sau Tết</td><td class="w">Tìm KOC, gửi mẫu, theo dõi video, đua top</td></tr>
+<tr><td>Livestream</td><td>T3</td><td class="w">Live hằng ngày trên cả 2 sàn, ngày sale live dài</td></tr>
+<tr><td>Kho vận</td><td>T3</td><td class="w">Đóng gói, gửi hàng, xử lý hoàn. Xưởng hỗ trợ đóng gói vào ngày sale và khi vượt 150 đơn/ngày (tháng 9 dự kiến khoảng 155 đơn/ngày)</td></tr>
+</tbody></table></div></div>
+<p class="note" style="margin-top:12px">Khi doanh thu tăng, bổ sung thêm booking và livestream trước. Cố vấn phụ trách chiến lược kinh doanh online và truyền thông marketing đa nền tảng, trực tiếp cùng đội triển khai, đào tạo, điều phối và giao việc cho đội. Tuyển dụng và lương do công ty quyết định.</p>
+</section>
+
+<section class="slide">
+<span class="eyebrow">09 · Lịch ngày sale 2027</span>
+<h2 class="st">12 mốc bán hàng trong 9 tháng</h2>
+<p class="sub">Tết Đinh Mùi: mùng 1 là thứ Bảy 6/2/2027. Hàng gửi chậm 1–2 tuần quanh Tết, nên chốt đơn Tết trước 28/1.</p>
+<div class="body"><div class="cal" id="cal"></div></div>
+</section>
+
+<!-- 10 -->
+<section class="slide sec" id="p10"><div class="in"><span class="n">10</span><h2>Chi phí hợp tác</h2><p class="sub">Cách đồng hành và chi phí hợp tác cùng thương hiệu HERMOD.</p></div><div class="ph"><img class="kb" src="ev2.jpg" alt="Giải pickleball HERMOD tài trợ"></div></section>
+
+<section class="slide">
+<span class="eyebrow">10 · Chi phí hợp tác</span>
+<h2 class="st">Đồng hành cùng kết quả: phí cố định thấp, phần lớn gắn với doanh thu</h2>
+<p class="sub">Cố vấn kinh doanh online và truyền thông marketing đa nền tảng, trực tiếp cùng đội vận hành triển khai từ ngày đầu, cho một thương hiệu mới bắt đầu lên sàn. Phí cố định giữ ở mức tối thiểu. Phần lớn chi phí gắn với doanh thu thực tế, để quyền lợi hai bên luôn cùng chiều với kết quả kinh doanh.</p>
+<div class="body c46">
+<div class="col">
+<div class="box" style="border-left:6px solid var(--navy)"><span class="tag n">Phí cố định</span><b class="big" style="display:block;margin-top:6px">5 triệu<small style="font-size:18px;font-weight:700"> /tháng</small></b><p class="small">Mức tối thiểu để duy trì công việc hằng tháng.</p></div>
+<div class="box" style="border-left:6px solid var(--red)"><span class="tag r">Theo kết quả</span><b class="big r" style="display:block;margin-top:6px">3,5%</b><p class="small">Trên doanh thu 2 sàn, sau khi trừ đơn hoàn và đơn hủy.</p></div>
+<div class="box nv"><h3>Vì sao cách tính này hợp lý</h3><ul class="t14"><li>Tháng doanh thu thấp thì chi phí thấp, công ty không phải gánh phí cứng lớn khi mới lên sàn.</li><li>Doanh thu tăng thì hai bên cùng hưởng, nên cố vấn luôn tập trung vào kết quả bán hàng thật.</li></ul></div>
+</div>
+<div class="col">
+<div class="c2" style="display:grid;gap:12px">
+<div class="box" style="border-top:5px solid var(--navy)"><b style="font-size:28px;font-weight:900;color:var(--navy)">01</b><h3 style="margin-top:4px">Định hướng</h3><ul class="t14"><li>Chiến lược kinh doanh online và truyền thông marketing đa nền tảng cho cả thương hiệu.</li><li>Sản phẩm chủ lực, giá bán, combo, các đợt tăng giá.</li><li>Chiến lược KOC top, KOC nhỏ, KOL nghệ sĩ.</li></ul></div>
+<div class="box" style="border-top:5px solid var(--red)"><b style="font-size:28px;font-weight:900;color:var(--red)">02</b><h3 style="margin-top:4px">Trực tiếp làm cùng đội</h3><ul class="t14"><li>Dựng 2 shop, đăng sản phẩm, chương trình khuyến mãi và ngày sale.</li><li>Kịch bản video, livestream, video AI; đăng đa nền tảng: TikTok, Shopee Video, Facebook, YouTube Shorts.</li><li>Trực tiếp làm việc và đàm phán với KOC.</li></ul></div>
+<div class="box" style="border-top:5px solid var(--orange)"><b style="font-size:28px;font-weight:900;color:var(--orange)">03</b><h3 style="margin-top:4px">Đào tạo và điều phối đội</h3><ul class="t14"><li>Đào tạo từng vị trí: vận hành, content, booking, livestream.</li><li>Điều phối, giao việc hằng tuần, theo dõi tiến độ.</li><li>Đánh giá hiệu quả công việc, để đội tự vận hành được.</li></ul></div>
+<div class="box" style="border-top:5px solid #5d5ab0"><b style="font-size:28px;font-weight:900;color:#5d5ab0">04</b><h3 style="margin-top:4px">Đo và điều chỉnh</h3><ul class="t14"><li>Theo dõi số liệu bán hàng hằng tuần.</li><li>Báo cáo Ban Giám đốc hằng tháng.</li><li>Điều chỉnh kế hoạch khi thị trường hoặc sàn thay đổi.</li></ul></div>
+</div>
+</div>
+</div></section>
+
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const f=(n,d=0)=>n.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const S=[...document.querySelectorAll('.slide')];
+S.forEach((s,i)=>{s.dataset.n=String(i+1).padStart(2,'0')+' / '+S.length;if(!s.id)s.id='s'+(i+1)});
+
+const T=[['p1','Thương hiệu','Điểm mạnh, định vị'],['p2','Thị trường','Kalodata 180 ngày, giá, thời tiết'],['p3','Đối thủ','Coolmate và shop bán áo giống HERMOD'],['p4','Sản phẩm & combo','3 tầng, 12 combo'],['p5','Lộ trình','5 key, 3 giai đoạn'],['p6','Tài chính','Doanh thu, tăng giá, tính giá'],['p7','Nội dung','Tuyến video, campaign'],['p8','Booking & live','KOC, KOL nghệ sĩ, ngân sách, live'],['p9','Vận hành','Nhân sự, lịch ngày sale'],['p10','Hợp tác','Chi phí cố vấn']];
+$('toc').innerHTML=T.map((t,i)=>`<a href="#${t[0]}"><b>${String(i+1).padStart(2,'0')}</b><span>${t[1]}<small>${t[2]}</small></span></a>`).join('');
+const SN={'Sản phẩm & combo':'Sản phẩm','Booking & live':'Booking'};$('tnav').innerHTML=T.map(t=>`<a href="#${t[0]}" data-s="${t[0]}">${SN[t[1]]||t[1]}</a>`).join('');
+
+const SC=[['Bộ quần áo thể thao',505.9,1],['Áo thể thao',226.5,1],['Áo thun thể thao',220.3,1],['Quần short thể thao',133.6,1],['Quần jogger',130.8,0],['Đồ mặc ngoài thể thao',118.9,0],['Áo khoác thể thao',85.5,0],['Quần legging',54.8,0],['Đồ thể thao trẻ em',49.8,0],['Áo lót thể thao',35.6,0]];
+$('subcat').innerHTML=SC.map(([n,v,h])=>`<div class="hbar"><span>${n}</span><div class="t"><i class="${h?'o':'g'}" style="width:${v/520*100}%"></i></div><b>${f(v,1)}</b></div>`).join('');
+
+const CH=[['Đồ thể thao & ngoài trời · 1.652 tỷ',[[70.0,'KOC','var(--orange)'],[20.0,'Tự bán','var(--navy)'],[10.0,'Cửa hàng','#9d9cbf']],[[50.3,'Video','var(--red)'],[33.7,'Live','var(--orange)'],[16.0,'Thẻ SP','#9d9cbf']]],['Áo thể thao · 226 tỷ',[[63.3,'KOC','var(--orange)'],[25.4,'Tự bán','var(--navy)'],[11.3,'Cửa hàng','#9d9cbf']],[[46.5,'Video','var(--red)'],[35.2,'Live','var(--orange)'],[18.2,'Thẻ SP','#9d9cbf']]],['Tất thể thao · 71 tỷ',[[62.6,'KOC','var(--orange)'],[25.6,'Tự bán','var(--navy)'],[11.8,'Cửa hàng','#9d9cbf']],[[53.0,'Video','var(--red)'],[20.0,'Live','var(--orange)'],[27.0,'Thẻ SP','#9d9cbf']]]];
+const bar=a=>`<div class="stack">${a.map(([v,n,c])=>`<span style="width:${v}%;background:${c}" title="${n} ${f(v,1)}%">${v>=12?n+' '+f(v,0)+'%':''}</span>`).join('')}</div>`;
+$('chan').innerHTML=CH.map(([n,a,b])=>`<div><div style="font-weight:800;font-size:14px;margin-bottom:4px;color:var(--navy)">${n} · 180 ngày</div>${bar(a)}<div style="height:4px"></div>${bar(b)}</div>`).join('')+`<p class="small">Dòng trên: ai bán (KOC, shop tự bán, gian cửa hàng). Dòng dưới: bán qua đâu (video, live, thẻ sản phẩm).</p>`;
+
+const TS=[['MIDORI SPORT',8.83,'137,8k',3.90,'Việt, tầm trung'],['GUNO Việt Nam',7.77,'132,8k',3.43,'Việt, tầm trung'],['Hoàng Phúc (Kappa)',7.33,'277,6k',3.24,'Hãng ngoại'],['360 SPORTS VIET NAM',4.94,'262,0k',2.18,'Việt, tầm trung'],['Bóng Đá Hẻm',4.92,'163,5k',2.17,'Đồ bóng đá'],['Coolmate for Women',4.63,'243,7k',2.05,'Việt, tầm trung'],['LI-NING Distributor',4.56,'840,1k',2.01,'Hãng ngoại'],['Kamito Sportswear*',1.33,'507,4k',null,'Đồ đội, đại sứ VĐV']];
+if($('topshop'))$('topshop').innerHTML=TS.map(([n,r,p,s,g])=>`<tr><td><b>${n}</b></td><td>${f(r,2)} tỷ</td><td>${s===null?f(r,2):f(r/6,2)} tỷ</td><td>${p}</td><td>${s===null?'–':f(s,2)+'%'}</td><td class="w">${g}</td></tr>`).join('')+`<tr><td colspan="6" class="small" style="text-align:left;white-space:normal">* Kamito Sportswear: toàn shop, 30 ngày. Shop chính Kamito Việt Nam bán 6,19 tỷ/30 ngày nhưng phần lớn là giày và vợt.</td></tr>`;
+
+const R2=[['GUNO','Áo thun thể thao có lỗ thoáng khí, ghi “chơi pick” trong tên; 3 mã lọt top 10','107–163k','KOC nhà @phuong.hxx bán 2,79 tỷ; nhiều mã giống nhau, đổi màu liên tục','Giá thấp nên khó lên phân khúc trên; ít câu chuyện thương hiệu','Đặt tên theo môn chơi, có 1 gương mặt riêng của shop, bán cao hơn 50–100k nhờ bảo chứng giải đấu'],['MIDORI SPORT','Đồ thể thao Việt, số 1 ngành Áo thể thao','~138k','Bán đều nhiều mã, giá dễ mua','Bán giá thấp, chưa rõ khác biệt về vải','Không đua giá; nói rõ vải công nghệ bằng video thử'],['Coolmate','Áo thể thao nữ, nói rõ công nghệ vải','~244k','Rất giỏi digital và live, đổi trả 60 ngày, freeship từ 200k','Không chuyên đồ cho môn chơi cụ thể','Học cách nói về vải; thêm chính sách đổi size 30 ngày'],['Kappa (Hoàng Phúc)','Áo thun Light Performance, mã top 1 ngành 4,34 tỷ','216–346k','Bán bằng tên hãng ngoại, xả hàng (clearance) để kéo đơn','Phụ thuộc giảm giá, không gắn môn chơi','Đứng dưới Kappa 50–80k với chất lượng tương đương'],['360 Sports','Đồ thể thao tầm trung','~262k','Gần khoảng giá HERMOD nhất','Thương hiệu ít nổi bật','Thắng bằng áo đôi và bộ thi đấu pickleball'],['Kamito · Kaiwin · Soxter','Đồ đội, áo thi đấu, có BST chữ ký VĐV','199–500k+','Đại sứ VĐV: Lý Hoàng Nam, Nguyễn Tiến Linh, đội pickleball Soxter','Kamito giảm 14%, xả hàng sâu; Soxter mới, chỉ pickleball','Dùng người chơi thật tại giải VTV thay đại sứ đắt tiền']];
+if(document.getElementById('kcomp')){const KB=[['b_kamito1','KAMITO','3,65 tỷ','Giày pickleball Slide Pro 884 tr, vợt Alpha 2 × Lý Hoàng Nam 532 tr'],['b_kamitopolo','KAMITO · ÁO','54 tr','4 mã polo Dominus 2 Pro, LS08 (379–389k)'],['b_wika','WIKA','3,03 tỷ','Giày bóng đá, giày Maru đa năng 350 tr'],['b_facolos','FACOLOS','1,28 tỷ','Giày Move One 657 tr, balo, bóng, vợt'],['b_zocker','ZOCKER','1,02 tỷ','Giày Đỗ Hùng Dũng, vợt Aspire 126 tr'],['b_soxter','SOXTER','751 tr','Vợt tặng kèm áo thi đấu, giày Motion 5000'],['b_jogar','JOGARBOLA','602 tr','Giày pickleball Panto 133 tr, polo Gambit 35 tr'],['b_kaiwin','KAIWIN','519 tr','Giày pickleball Balance 173 tr']];
+const LG={'KAMITO':'lg_kamito','KAMITO · ÁO':'lg_kamito','ZOCKER':'lg_zocker','SOXTER':'lg_soxter','JOGARBOLA':'lg_jogarbola','KAIWIN':'lg_kaiwin'};
+if($('kbrand'))$('kbrand').innerHTML=KB.map(([i,b,r,d])=>`<div class="pc"><div class="ph"><img src="${i}.jpg" alt="${b}"></div><div style="height:28px;display:flex;align-items:center;gap:6px">${LG[b]?`<img src="${LG[b]}.png" alt="${b}" style="max-height:24px;max-width:80%;width:auto">${b.includes('ÁO')?'<b style="font-size:12px;color:var(--navy)">ÁO</b>':''}`:`<b style="font-weight:900;color:var(--navy);letter-spacing:.04em">${b}</b>`}</div><span class="pr">${r}</span><span class="s">${d}</span></div>`).join('');
+const KC=[['Kamito','Lý Hoàng Nam, Trịnh Linh Giang, Nguyễn Tiến Minh, Alix Trương','Giày pickleball, giày bóng chuyền, vợt','3,65 tỷ','Polo 290–459k, bán ít (54 tr)','Không đua giày, vợt. Thắng ở áo lẻ: polo pickleball 245–265k rẻ hơn khoảng 120k'],['Wika','Nguyễn Đắc Tiến, Quang Dương; tài trợ Glory Cup 2026','Giày bóng đá, giày đa năng','3,03 tỷ','Gần như không có trên top','Cùng tài trợ Glory Cup: đặt gian hàng áo ngay tại giải'],['Facolos','Chưa rõ đại sứ (cần kiểm tra)','Giày, balo, bóng, vợt','1,28 tỷ','Áo pickleball 227k, ~14 tr','Combo áo + tất + bóng PROX48 rẻ hơn mua lẻ'],['Zocker','Đỗ Hùng Dũng, Phúc Huỳnh','Giày bóng đá, vợt','1,02 tỷ','Chưa có áo nổi bật','Mời người chơi pickleball phong trào mặc HERMOD'],['Soxter','Soxter Pro Team, VĐV quốc tế','Vợt, giày, balo, tất','751 tr','Áo chỉ để tặng kèm vợt','Bán áo như sản phẩm chính, có câu chuyện vải'],['Jogarbola','Team Jogarbola Pickleball (7/2026): Đỗ Minh Quân, Trịnh Linh Giang, Trương Vinh Hiển','Giày pickleball','602 tr','Polo Gambit 498k, 35 tr','Polo tương đương, giá bằng một nửa'],['Kaiwin','Nguyễn Tiến Linh','Giày pickleball, bóng đá','519 tr','Áo T-shirt 199–379k, polo 459k','Đứng dưới giá Kaiwin, đẹp hơn để mặc ra phố']];
+$('kcomp').innerHTML=KC.map(r=>`<tr><td><b>${r[0]}</b></td><td class="w">${r[1]}</td><td class="w">${r[2]}</td><td>${r[3]}</td><td class="w">${r[4]}</td><td class="w">${r[5]}</td></tr>`).join('');}
+/* 03 competitors from similar products */
+{const G=[['1 · Áo thể thao polo, cổ tròn, cổ tim, sát nách','21 mẫu: CL01–03, CR01–04, CH01–02, CX01–02, TL01–08, DP01, BA03, T03 · 155–450k','Coolmate (ProMax-S1, Exdry), POLOVIVIP, Li-Ning, GYMSQUAD, BAZIK BION, Beyono','1.520 tr (top 10 polo)','220–585k','<span class="pill bad">Cao · Coolmate chiếm 61%</span>'],['1b · Áo bóng chuyền, cầu lông','T01, T02 · 170k','V Badwear, MIXVIET, Li-Ning, Royki','831 tr cầu lông · 247 tr pickleball','65–210k','<span class="pill warn">Trung bình · nhiều hàng rẻ</span>'],['2 · Quần thể thao','8 mẫu: BQ02–03, LQ01–02, PQ01, SQ01–03 · 160–269k','Coolmate (combo short Moving, Maxcool, Promax)','chờ số','220–330k/combo','<span class="pill warn">Cao ở Coolmate, ít shop khác</span>'],['3 · Chân váy','CV01, CV02 · 249–259k','UNIQ, Jasmine Flow, THEKIM, Fitme','254 tr (set váy)','190–580k','<span class="pill warn">Thấp đến trung bình</span>'],['Áo đôi nam nữ (bán theo dịp)','Cả 23 mẫu áo đều có bản đôi','Today U Wear (1 mã)','~3 tr','~140k','<span class="pill ok">Thị trường còn nhỏ</span>']];
+$('grp').innerHTML=G.map(r=>`<tr><td><b>${r[0]}</b></td><td class="w">${r[1]}</td><td class="w">${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join('');
+const GI=[['cl02','k_cm3','Áo polo: HERMOD CL02 · Coolmate ProMax-S1'],['t01','k_vbad','Áo bóng chuyền: HERMOD T01 · V Badwear'],['cl03nu','k_uniq','Nữ + chân váy: HERMOD · UNIQ'],['tl06','k_couple','Áo đôi: HERMOD TL06 · Today U Wear']];
+$('grpimg').innerHTML=GI.map(([a,b,t])=>`<div><div class="c2" style="display:grid;gap:4px"><div class="ph" style="aspect-ratio:1"><img src="${a}.jpg" alt=""></div><div class="ph" style="aspect-ratio:1"><img src="${b}.jpg" alt=""></div></div><div class="cap">${t}</div></div>`).join('');
+const card=a=>a.map(([i,b,n,p,r,u,s])=>`<div class="pc"><div class="ph"><img src="${i}.jpg" alt="${b} ${n}"></div><span class="tag n" style="align-self:flex-start">${b}</span><h4>${n}</h4><span class="pr">${p}</span><span class="s"><b>${r}</b>/30 ngày · ${u} đơn${s?' · '+s:''}</span></div>`).join('');
+$('g1').innerHTML=card([['k_cm3','Coolmate','Combo 3 áo polo ProMax-S1 tặng 1 đôi tất','552k/combo','805,9 tr','1.460','~184k/áo'],['k_cm1','Coolmate','Áo polo ProMax-S1 lẻ','220k','115,3 tr','523',''],['k_lining','Li-Ning','Áo polo Badminton/Tennis','585k','253,4 tr','433',''],['k_gym','GYMSQUAD','Áo polo thể thao basic','221k','97,7 tr','442',''],['k_bazik','BAZIK BION','Polo pickleball Polyamide V-neck','275k','48,4 tr','176',''],['k_beyono','Beyono','Polo Champ CB14 Airweave','218k','41,3 tr','189','+500%'],['k_jogar','Jogarbola','Polo Gambit','498k','34,8 tr','70',''],['k_adidas','adidas','Polo Tennis Club','854k','30,8 tr','36','']]);
+$('g2').innerHTML=card([['k_mix1','MIXVIET','Áo + chân váy cầu lông, pickleball nữ','66k','166,7 tr','2.540',''],['k_vbad','V Badwear','Áo, quần cầu lông A1046','76k','126,9 tr','1.680','6 mã: 447 tr'],['k_lnbad','Li-Ning','Bộ quần áo cầu lông khô nhanh','615k','55,4 tr','90',''],['k_royki','Royki','Set pickleball nam BT2611','196k','60,9 tr','311','số 1 áo pickleball'],['k_basix','basix','Áo Minimalism phối viền','149k','43,2 tr','290',''],['k_rpm','RPM','Áo pickleball logo RPM','207k','30,1 tr','145',''],['k_franklin','Franklin','Áo pickleball (Kim Long)','227k','17,3 tr','76','']]);
+$('g3').innerHTML=card([['k_uniq','UNIQ','Set váy pickleball Cool Peel','399k','42,3 tr','106','3 mã: 81 tr'],['k_jas','Jasmine Flow','Set áo + váy xếp ly JG032','352k','35,2 tr','100',''],['k_thekim','THEKIM','Set váy pickleball CS417','581k','34,3 tr','59',''],['k_fitme','Fitme','Váy pickleball SOLEIL','194k','26,4 tr','136','+268%']]);
+const PT=[[552,805.87,0,'Coolmate combo'],[220,115.3,0,'Coolmate'],[585,253.42,0,'Li-Ning'],[221,97.7,0,'GYMSQUAD'],[275,48.39,0,'BAZIK'],[218,41.25,0,'Beyono'],[498,34.83,0,'Jogarbola'],[854,30.75,0,'adidas'],[66,166.66,1,'MIXVIET'],[76,126.92,1,'V Badwear'],[80,117.46,1,''],[615,55.37,1,'Li-Ning bộ'],[196,60.94,1,'Royki'],[149,43.19,1,'basix'],[207,30.06,1,'RPM'],[227,17.27,1,''],[399,42.29,2,'UNIQ'],[352,35.22,2,'Jasmine'],[581,34.28,2,'THEKIM'],[194,26.38,2,'Fitme']];
+{const W=660,H=330,L=50,R=16,T=14,B=34,xm=900,lo=Math.log10(10),hi=Math.log10(1000);const x=v=>L+v/xm*(W-L-R),y=v=>T+(hi-Math.log10(v))/(hi-lo)*(H-T-B);let s=`<rect x="${x(165)}" y="${T}" width="${x(305)-x(165)}" height="${H-T-B}" fill="#fde9e1"/><text x="${(x(165)+x(305))/2}" y="${T+14}" font-size="11" font-weight="800" text-anchor="middle" fill="#ec5a33">HERMOD 165–305k</text>`;
+[10,30,100,300,1000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#ebebeb"/><text x="${L-6}" y="${y(v)+4}" font-size="11" text-anchor="end">${v} tr</text>`});
+[0,200,400,600,800].forEach(v=>{s+=`<text x="${x(v)}" y="${H-12}" font-size="11" text-anchor="middle">${v}k</text>`});
+const col=['#292663','#e21f35','#c47bd8'];PT.forEach(([p,r,g,n])=>{s+=`<circle cx="${x(p)}" cy="${y(r)}" r="6" fill="${col[g]}" fill-opacity=".85"/>`;if(n)s+=`<text x="${x(p)+9}" y="${y(r)+4}" font-size="11">${n}</text>`});
+$('pmap').innerHTML=s;}
+const RC=[['COOLMATE','Đối thủ số 1','k_cm3','Áo polo ProMax-S1: 921 tr/30 ngày (2 mã), 184–220k/áo','Combo 3 áo tặng tất. Nói rõ công nghệ vải. Đổi trả 60 ngày. Live và digital rất mạnh.','Không gắn môn chơi, không có giải đấu, không bán áo đôi.','Combo 3 áo CL02 tặng tất ~199k/áo. Lấy giải VTV làm bảo chứng.'],['LI-NING','Hãng cầu lông ngoại','k_lining','Polo 253 tr + bộ cầu lông 55 tr, giá 585–615k','Tên hãng cầu lông lớn, ghi rõ môn chơi và công nghệ trong tên.','Giá cao gấp 2–3 lần HERMOD.','Chất vải tương đương, giá bằng một nửa. Video so sánh thẳng.'],['V BADWEAR','Đồ cầu lông giá rẻ','k_vbad','6 mã áo cầu lông: 447 tr, giá ~76k','Nhiều mẫu, nhiều màu, hơn 1.000 đơn/mã.','Không có thương hiệu, lãi mỏng.','Không đua giá. Dùng tất và băng tay để lấy khách giá rẻ.'],['MIXVIET','Bộ cầu lông, pickleball nữ','k_mix1','5 mã: 302 tr, giá 65–100k','Bán bộ áo + chân váy cho nữ, nhiều đơn.','Giá rẻ, khó lên phân khúc trên.','Set nữ HERMOD giá 280–380k, có giải đấu và vải công nghệ.'],['BAZIK BION · BEYONO','Cùng tầm giá HERMOD','k_bazik','Polo pickleball 218–275k, 41–48 tr/mã','Gắn đúng pickleball. Beyono tăng 500% nhờ mẫu mới.','Còn nhỏ, chưa có bảo chứng.','Đối thủ ngang tầm: thắng bằng giải đấu, áo đôi và combo.'],['UNIQ · THEKIM','Set nữ pickleball','k_uniq','Set áo + váy 350–580k, 34–42 tr/mã','Thiết kế nữ đẹp, có quần bảo hộ trong váy.','Chỉ bán cho nữ, ít hàng nam.','Bán set đôi: áo nam + set nữ cùng màu.']];
+$('rcards').innerHTML=RC.map(([b,t,i,a,s,w,h],k)=>`<div class="box" style="display:grid;gap:8px;${k==0?'border:2px solid var(--red)':''}"><div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center"><div class="ph" style="aspect-ratio:1"><img src="${i}.jpg" alt="${b}"></div><div><div style="font-weight:900;font-size:18px;letter-spacing:.04em;color:var(--navy)">${b}</div><span class="tag ${k==0?'r':'n'}">${t}</span></div></div><p class="small"><b>Bán:</b> ${a}</p><p class="small"><b>Mạnh:</b> ${s}</p><p class="small"><b>Yếu:</b> ${w}</p><p class="small" style="color:var(--ink)"><b>HERMOD:</b> ${h}</p></div>`).join('');}
+
+const PS=[['Dưới 100k','Áo chống nắng 75,7k (52.380 chiếc), áo khoác 88,2k (40.540 chiếc)','bad','Hàng xưởng, đua giá'],['100–200k','GUNO 107–163k, bóng đá 146k, MIDORI 138k','warn','Đông shop nhất'],['200–350k','Kappa 216–346k, MONIS 229k, Coolmate 244k, 360 Sports 262k','ok','Thương hiệu tầm trung'],['Trên 800k','Li-Ning 840k, Wilson 2,23 triệu','bad','Hãng ngoại, vợt']];
+$('price').innerHTML=PS.map(([a,b,c,t],i)=>`<div class="box" style="margin-bottom:8px;${i==2?'border:2px solid var(--orange)':''}"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><b style="font-size:20px;font-weight:900;color:var(--navy)">${a}</b><span class="pill ${c}">${t}</span></div><div style="font-size:13px">${b}</div></div>`).join('');
+
+const TM=[[16.6,17.4,20.2,23.9,27.4,29.0,29.2,28.6,27.5],[21.5,22.4,24.1,26.2,28.2,29.2,29.1,28.9,27.6],[26.0,26.8,28.0,29.2,28.8,27.8,27.4,27.3,27.1]];
+{const W=640,H=260,L=40,R=16,Tp=16,B=30,mn=14,mx=32;const x=i=>L+i*(W-L-R)/8,y=v=>Tp+(mx-v)/(mx-mn)*(H-Tp-B);let s=`<rect x="${L}" y="${y(24)}" width="${W-L-R}" height="${y(mn)-y(24)}" fill="#f4f4f8"/>`;for(let v=14;v<=32;v+=4){s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#ebebeb" stroke-width="1"/><text x="${L-6}" y="${y(v)+4}" font-size="11" text-anchor="end">${v}°</text>`}for(let i=0;i<9;i++)s+=`<text x="${x(i)}" y="${H-10}" font-size="12" font-weight="700" text-anchor="middle">T${i+1}</text>`;const col=['#292663','#ec5a33','#e21f35'];TM.forEach((a,k)=>{s+=`<polyline fill="none" stroke="${col[k]}" stroke-width="3" points="${a.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`;a.forEach((v,i)=>{s+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${col[k]}"/>`})});s+=`<text x="${W-R}" y="${y(24)-5}" font-size="11" text-anchor="end">24°C</text>`;$('temp').innerHTML=s}
+
+const SE=[['T1','17°','22°','26°','25 / 55 / 80','50 · 25 · 25','Áo đôi TL06 đón Tết, tất, quà Tết thể thao. Miền Bắc: màu đậm, phụ kiện, vợt'],['T2','17°','22°','27°','25 / 60 / 85','50 · 25 · 25','Áo đôi 14/2, áo CL02, tất. Sau Tết chạy “khởi động năm mới”'],['T3','20°','24°','28°','40 / 70 / 90','45 · 25 · 30','Áo nữ 8/3, áo cộc tay, set tất. Miền Bắc nồm ẩm: vải nhanh khô'],['T4','24°','26°','29°','65 / 85 / 100','35 · 20 · 45','Sát nách SN27, ba lỗ BL27, quần SQ03. TP.HCM nóng nhất năm'],['T5','27°','28°','29°','90 / 95 / 95','35 · 20 · 45','Toàn quốc vào hè. Combo áo + quần, áo chống nắng'],['T6','29°','29°','28°','100 / 100 / 90','30 · 20 · 50','Cao điểm. Miền Nam vào mùa mưa: vải nhanh khô, màu đậm'],['T7','29°','29°','27°','100 / 100 / 85','30 · 20 · 50','Cao điểm hè, 7.7. Áo đôi đi du lịch'],['T8','29°','29°','27°','95 / 100 / 85','30 · 20 · 50','8.8. Mưa bão miền Bắc: người ở nhà mua online nhiều hơn'],['T9','28°','28°','27°','85 / 85 / 85','35 · 20 · 45','9.9, mùa giải đấu. Bộ thi đấu, vợt, BST CR04']];
+$('season').innerHTML=SE.map(r=>`<tr>${r.map((c,i)=>`<td${i==6?' class="w"':''}>${i==0?'<b>'+c+'</b>':c}</td>`).join('')}</tr>`).join('');
+
+const FT=[['Áo Coollite TL06','265k','Shop thương hiệu bán 133–278k. Áo đôi thể thao còn rất ít người mua','ok','Chủ lực 2, bán lẻ nam, nữ; bản đôi theo dịp'],['Áo polo Climacool CL02','245k','Coolmate 244k, Kappa 216–346k bán tốt','ok','Chủ lực 1, video thử vải, live, combo 3 áo'],['Quần SQ03','225k','Quần short thể thao 133,6 tỷ (8%); bộ quần áo chiếm 31%','ok','Chủ lực 3, bán trong combo'],['Áo Caro CR03','215k','Nằm giữa vùng 200–350k','ok','Đồng phục CLB, đội nhóm'],['Áo sát nách SN27-01','165k','Chỉ bán mạnh khi trời trên 26°C','warn','T1–T3 chỉ quảng cáo miền Nam, đẩy mạnh từ T4'],['Áo ba lỗ BL27-01','98k','Vùng dưới 100k đông hàng xưởng','warn','Hàng mùa hè, không chạy quảng cáo riêng'],['Tất (Active 3, cổ lửng)','62–99k','Tất thể thao +59,3%, thẻ SP chiếm 27%','ok','Tầng 1 và mua kèm ở mọi trang'],['Đề xuất thêm: áo chống nắng','~120–150k','Mã top 2 ngành bán 52.380 chiếc, giá 75,7k','warn','Xưởng làm 1 mã chất tốt hơn, bán T4–T8']];
+const lab={ok:'Hợp',warn:'Hợp theo mùa',bad:'Không hợp'};
+{const card=(a)=>a.map(([im,n,sku,p,l,t])=>`<div class="pc"><div class="ph" style="${t=='CL'?'outline:3px solid var(--red);outline-offset:-3px':''}">${im?`<img src="${im}.jpg" alt="${n}">`:'<div style="position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:11px;text-align:center;padding:6px">chưa có ảnh trên web</div>'}</div>${t=='CL'?'<span class="tag r" style="align-self:flex-start">Chủ lực</span>':t?`<span class="tag n" style="align-self:flex-start">${t}</span>`:''}<h4>${n}</h4><span class="s">${sku}</span><span class="pr">${p}</span><span class="s">Lãi ${l}</span></div>`).join('');
+$('catA').innerHTML=card([['tl06','Áo Coollite 06 nam - nữ','TL06','265.000đ','15,6%','CL'],['cl02','Áo Climacool 02 nam - nữ','CL02','245.000đ','14,4%','CL'],['','Áo đồng phục SK01 nam - nữ','ĐPSK01','185.000đ','15,8%','Phễu đại lý'],['cr04','Áo Aeroflex nam - nữ','CR04','365.000đ','15,2%',''],['cr03','Áo Caro 03 nam - nữ','CR03','215.000đ','15,5%',''],['','Áo Aircool nam','TS27-01','235.000đ','15,5%','Mới 2027'],['','Áo Aerolux nam - nữ','PL27-01','285.000đ','14,5%','Mới 2027'],['','Áo Aeromatrix nam - nữ','PL27-02','315.000đ','14,7%','Mới 2027'],['','Áo Climachill 03 nam','PL27-03','215.000đ','15,5%','Mới 2027'],['','Áo Coolmax 04 nam','PL27-04','285.000đ','14,5%','Mới 2027'],['','Áo sát nách 01 nam','SN27-01','165.000đ','14,1%','Hè'],['','Áo ba lỗ 01 nam','BL27-01','98.000đ','15,1%','Hè']]);
+$('catQ').innerHTML=card([['sq03','Quần xi dãn nam cao cấp 03','SQ03','225.000đ','14,8%','CL'],['','Quần short Swiflex nam','SQ27-01','245.000đ','15,2%','Mới 2027'],['','Quần short Flex Run nam','SQ27-02','235.000đ','15,0%','Mới 2027'],['','Quần short Poly nam - nữ','BQ27-01','205.000đ','14,8%','Phễu đại lý'],['','Quần short Flex On nam','SQ27-03','215.000đ','15,5%','Mới 2027'],['','Sịp đùi cao cấp 01, 02','BX27-01/02','115.000đ','15,9%',''],['','Sịp tam giác cao cấp 01, 02','BF27-01/02','105.000đ','15,0%','']]);
+$('catP').innerHTML=card([['set3','Set 3 đôi tất Active 3','HM-TAT-SET3','99.000đ','10,4%','Phễu TikTok'],['hm108','Băng tay dài cao cấp','HM108','72.000đ','10,1%','Phễu TikTok'],['bong','Bóng Pickleball Pro X48 Gen 2','PROX48 GEN2','52.000đ','10,2%','Phễu đại lý'],['tat','Tất thể thao cổ lửng 01, 02','HM-TATTTNAMLUNG','62.000đ','10,1%',''],['','Tất thể thao cổ cao 01, 02','HM-TATTTNAMCAO','62.000đ','10,1%',''],['','Tất nam cổ ngắn · nữ cổ cao · nữ cổ trung','HM-TATNAM/NU','54.000đ','10,7%',''],['','Tất nam cổ ngắn 02 · cổ trung 02','HM-CSNAM','37.000đ','10,1%','']]);}
+const FT2=[['tl06nu','Áo Hermod Coollite 06 nam - nữ (TL06)','Cổ tròn họa tiết · nam, nữ','265k','Shop thương hiệu bán 133–278k','ok','Chủ lực 1: bán lẻ; bản đôi chỉ mở theo dịp'],['cl02','Áo Hermod Climacool 02 nam - nữ (CL02)','Polo có cổ · nam, nữ','245k','Coolmate polo ProMax-S1 ~184–220k/áo, Kappa 216–346k bán tốt','ok','Chủ lực 2: video thử vải, live, combo 3 áo tặng tất'],['sq03','Quần Nam Hermod SQ03','Quần short thể thao','225k','Quần short thể thao 133,6 tỷ/180 ngày; bộ quần áo chiếm 31%','ok','Chủ lực 3: bán trong bộ áo + quần'],['cr03','Áo Thể Thao Hermod CR03 – New Collection','Polo caro · nam, nữ','215k','Nằm giữa vùng 200–350k','ok','Đồng phục CLB, đội nhóm'],['','Áo sát nách SN27-01 (theo file giá)','Sát nách · mùa hè','165k','Chỉ bán mạnh khi trời trên 26°C','warn','Booking KOC miền Nam T1–T3, đẩy mạnh từ T4'],['','Áo ba lỗ BL27-01 (theo file giá)','Ba lỗ · mùa hè','98k','Vùng dưới 100k đông hàng xưởng','warn','Món lẻ giá dễ mùa hè'],['set3','Set 3 Đôi Tất Thể Thao Hermod Active 3 · Tất cổ lửng 01','Tất thể thao','62–99k','Tất thể thao +59,3%/180 ngày, thẻ sản phẩm chiếm 27%','ok','Món mở đầu, mua kèm, quà trong combo'],['','Đề xuất thêm: áo chống nắng thể thao','Mới','~120–150k','Mã top 2 ngành bán 52.380 chiếc, giá 75,7k','warn','Xưởng làm 1 mã chất tốt hơn, bán T4–T8']];
+$('fit').innerHTML=FT2.map(r=>`<tr><td style="width:64px">${r[0]?`<div class="ph" style="width:56px;height:56px"><img src="${r[0]}.jpg" alt="${r[1]}"></div>`:'<div style="width:56px;height:56px;background:var(--cream);display:grid;place-items:center;font-size:10px;color:var(--mute);text-align:center">chưa có ảnh</div>'}</td><td class="w"><b>${r[1]}</b><div class="small">${r[2]}</div></td><td>${r[3]}</td><td class="w">${r[4]}</td><td><span class="pill ${r[5]}">${lab[r[5]]}</span></td><td class="w">${r[6]}</td></tr>`).join('');
+
+const TR=[['<span class="tag">1 · Kéo khách</span>','Lấy khách mới, lấy đánh giá, làm hàng mua kèm và quà tặng','52–99k','~10%','35%','12%','Không chạy quảng cáo riêng, gắn ở thẻ mua kèm, dùng làm mẫu KOC','Số đánh giá, tỷ lệ khách quay lại mua áo'],['<span class="tag r">2 · Mang lãi</span>','Tạo phần lớn doanh thu và lợi nhuận. 3 mã chủ lực + 3 mã theo mùa','98–265k','~15%','52%','70%','Dồn quảng cáo, KOC và live vào 3 mã chủ lực','Doanh thu/mã, chi phí quảng cáo/doanh thu ≤10%'],['<span class="tag n">3 · Giữ hình ảnh</span>','Nâng giá trị thương hiệu và giá trị đơn, cho khách thấy HERMOD là hãng thi đấu','365k–1,65tr','~15%','3%','8%','Ảnh bìa shop, video giải đấu, combo nâng cấp','Giá trị đơn bình quân, lượt tìm “hermod”'],['<b>Combo</b>','Kéo giá trị đơn, giảm phí cố định trên mỗi món','189–520k','12–16%','10%','18%*','Theo mùa và ngày sale, gắn trong live','Tỷ lệ đơn có combo']];
+$('tier').innerHTML=TR.map(r=>`<tr>${r.map((c,i)=>`<td class="${[1,6,7].includes(i)?'w':''}">${c}</td>`).join('')}</tr>`).join('')+`<tr><td colspan="8" class="small" style="text-align:left;white-space:normal">* Combo tính chung trong doanh thu tầng 2 và tầng 3, nên tổng các tầng không cộng thành 100%.</td></tr>`;
+
+const P=a=>a.map(([i,i2,n,p,s])=>`<div class="pc"><div class="ph">${i?`<img src="${i}.jpg" alt="${n}">`:'<div style="position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:12px">chưa có ảnh</div>'}${i2?`<img src="${i2}.jpg" alt="">`:''}</div><h4>${n}</h4><span class="pr">${p}</span><span class="s">${s}</span></div>`).join('');
+$('t1').innerHTML=P([['set3','tat2','Set 3 đôi tất Active 3','99.000đ','Lãi 10,4%'],['tat','tat1','Tất cổ lửng 01','62.000đ','Lãi 10,1%'],['bong','','Bóng Pro X48 Gen 2','52.000đ','Lãi 10,2%'],['hm108','','Băng tay HM108','72.000đ','Lãi ~10%']]);
+$('t2').innerHTML=P([['tl06nu','tl06','Áo Coollite 06 (TL06)','265.000đ','Chủ lực 1 · lãi 15,6%'],['cl02','cl02a','Áo Climacool 02 (CL02)','245.000đ','Chủ lực 2 · lãi 14,4%'],['sq03','sq03b','Quần SQ03','225.000đ','Chủ lực 3 · lãi 14,8%'],['cr03','cr01','Áo Caro CR03','215.000đ','Đội nhóm · lãi 15,5%'],['','','Áo sát nách SN27-01','165.000đ','Mùa hè · lãi ~15%'],['','','Áo ba lỗ BL27-01','98.000đ','Mùa hè · lãi ~15%']]);
+$('t3').innerHTML=P([['cr04','cr04a','Áo Aeroflex CR04','365.000đ','Lãi 15,2% · BST mới'],['cr04b','cr04c','CR04 đôi nam nữ','365.000đ/áo','Ảnh BST'],['vot9','','Vợt HM009','990.000đ','Giá web · cần giá vốn'],['vot1','','Vợt HM001 Luxury','1.650.000đ','Giá web · cần giá vốn'],['vot11','','Vợt HM011','Chưa có giá','Mẫu mới'],['vot5','','Vợt HM005','Chưa có giá','Mẫu nữ']]);
+
+const CB=[['Số lượng','Combo 3 áo polo CL02 tặng 1 đôi tất (233k/áo)','735k','699k','13,4%','Mã đầu tàu, bán bằng live. Coolmate bán combo 3 polo 551k'],['Theo dịp','Combo áo đôi TL06 nam + nữ tặng 2 đôi tất','530k','540k','14,4%','Chỉ mở dịp Tết, 14/2, 8/3, không làm chủ lực'],['Số lượng','Set 2 hộp tất Active 3 (6 đôi)','198k','189k','11,8%','Mua kèm mọi đơn, mẫu gửi KOC'],['Số lượng','Mua 2 áo bất kỳ giảm 10% (như Coolmate)','–','–','~11–12%','Ngày sale, mã mới ra'],['Set','Bộ ra sân: áo CL02 + quần SQ03 tặng tất','470k','479k','15,0%','Quanh năm, chủ lực trong live'],['Set','Bộ mùa hè: áo sát nách SN27-01 + quần SQ03','390k','379k','15,4%','T4–T8'],['Set','Set nữ: áo + chân váy CV01','~460k','cần giá vốn CV01','cần tính','Khách nữ chơi pickleball, tennis'],['Quà tặng','Áo TL06 lẻ tặng tất cổ ngắn','265k','265k','12,4%','Ngày sale, đơn đầu tiên'],['Quà tặng','Đơn từ 499k tặng bóng PROX48','–','–','cần tính','9.9, ngày giải đấu'],['Mùa / sự kiện','Áo phiên bản giải VTV Cup, Glory Cup','–','~290–390k','~15%','Ra đúng tuần giải, như BST FW và Marvel của Coolmate'],['Chức năng','Bộ người mới chơi: áo + tất + bóng + vợt HM009','~1.380k','cần giá vốn vợt','cần tính','Từ T4'],['B2B','Đồng phục CLB từ 10 áo CR03','2.150k','~1.990k','cần tính','Qua Zalo OA, nhóm CLB']];
+const cg={'Chức năng':'n','Quà tặng':'','Số lượng':'r','Set':'n','Mùa / sự kiện':'g','B2B':'n','Theo dịp':''};
+$('combo').innerHTML=CB.map(r=>`<tr><td><span class="tag ${cg[r[0]]}">${r[0]}</span></td><td class="w"><b>${r[1]}</b></td><td>${r[2]}</td><td><b>${r[3]}</b></td><td>${r[4]=='cần tính'?'<span class="pill warn">cần tính</span>':'<b>'+r[4]+'</b>'}</td><td class="w">${r[5]}</td></tr>`).join('');
+
+const M=[{R:20,tt:8,o:133,a:150,m:13.82,st:3,py:24,mk:2},{R:50,tt:20,o:303,a:165,m:13.96,st:5,py:18.8,mk:2},{R:350,tt:133,o:1944,a:180,m:14.14,st:8,py:58,mk:4},{R:500,tt:175,o:2451,a:204,m:15.77,st:8,py:59.2,mk:5},{R:650,tt:215,o:3023,a:215,m:15.91,st:8,py:64,mk:6},{R:800,tt:256,o:3556,a:225,m:15.98,st:8,py:64,mk:7.5},{R:950,tt:295,o:3846,a:247,m:17.71,st:10,py:77.6,mk:8.5},{R:1080,tt:324,o:4269,a:253,m:17.81,st:10,py:80,mk:9.2},{R:1200,tt:360,o:4651,a:258,m:17.90,st:10,py:80,mk:6}];
+const BKF=[0,0,32,0,0,32,0,0,32],BK=M.map((x,i)=>i<2?0:Math.round((BKF[i]+x.R*.1*(x.tt/x.R*.04+(1-x.tt/x.R)*.06))*10)/10);const KL=[0,0,0,30,0,30,0,0,0];M.forEach((x,i)=>{x.pre=Math.round(x.R*(x.m+8)/100*10)/10;x.pay=x.py;x.bk=BK[i];x.bkA=Math.round(Math.min(x.bk,x.R*.03)*10)/10;x.bkO=Math.round((x.bk-x.bkA)*10)/10;x.cv=Math.round((5+x.R*.98*.035)*10)/10;x.kl=KL[i];x.p=Math.round((x.pre-x.pay-x.mk-x.bkO-x.cv-x.kl)*10)/10;x.pc=x.p/x.R*100});
+$('rev').innerHTML=M.map(x=>`<div class="cl"><div class="v">${f(x.R)}</div><div class="tt" style="height:${x.tt/1200*80}%"></div><div class="sp" style="height:${(x.R-x.tt)/1200*80}%"></div><div class="pr" style="color:${x.p<0?'var(--bad)':'var(--ok)'}">${x.p<0?'−':'+'}${f(Math.abs(x.p),1)}</div></div>`).join('');
+$('xl').innerHTML=M.map((x,i)=>`<span>T${i+1}</span>`).join('');
+const sum=g=>M.reduce((s,x)=>s+g(x),0);
+const rows=[['Doanh thu 2 sàn',x=>x.R,0,'b'],['· TikTok Shop',x=>x.tt,0],['· Shopee',x=>x.R-x.tt,0],['Số đơn',x=>x.o,0],['Giá trị đơn TB (nghìn đ)',x=>x.a,0,'ns'],['GMV Max (quảng cáo trong giá)',x=>x.R*.1-x.bkA,1],['Lãi theo giá bán %',x=>x.m,1,'ns'],['Quỹ trong giá (lãi giá + 8%)',x=>x.pre,1],['Số người',x=>x.st,0,'ns'],['Lương nhân sự',x=>x.pay,1],['Marketing thêm (ngoài giá)',x=>x.mk,1],['KOC top (giữ lịch + thưởng hoa hồng)',x=>x.bk,1],['· lấy từ quỹ quảng cáo trong giá',x=>x.bkA,1,'ns2'],['· phần ngoài giá (trừ vào lãi)',x=>x.bkO,1],['KOL nghệ sĩ (phủ nhận diện)',x=>x.kl,1],['Cố vấn (5 tr + 3,5% doanh thu sau hoàn hủy)',x=>x.cv,1],['Lãi công ty',x=>x.p,1,'p'],['Lãi công ty %',x=>x.pc,1,'pc']];
+if($('pl'))$('pl').innerHTML=rows.map(([n,g,d,k])=>`<tr class="${k=='b'||k=='p'||k=='pc'?'hl':''}"><td>${n}</td>${M.map(x=>{const v=g(x);const neg=(k=='p'||k=='pc')&&v<0;return `<td${neg?' class="neg"':''}>${f(v,d)}${k=='pc'?'%':''}</td>`}).join('')}<td><b>${k=='ns'?'':k=='pc'?f(sum(x=>x.p)/sum(x=>x.R)*100,1)+'%':f(sum(g),d)}</b></td></tr>`).join('');
+
+{const BD=[0,1.2,6,4.8,0,0,2.4,0,0],B=M.map((x,i)=>Math.round((x.p-BD[i])*10)/10);let cb=0,ca=0;const CB=B.map(v=>cb=Math.round((cb+v)*10)/10),CA=M.map(x=>ca=Math.round((ca+x.p)*10)/10);
+const rowC=(n,a,cls)=>`<tr><td><b>${n}</b></td>${a.map(v=>`<td class="${cls?cls(v):''}">${f(v,1)}</td>`).join('')}</tr>`;
+$('cumt').innerHTML=rowC('Lãi (lỗ) trong tháng',M.map(x=>x.p),v=>v<0?'neg':'')+rowC('Tổng từ T1 đến hết tháng',CA,v=>v<0?'neg':'pos');
+{const W=640,H=280,L=48,R=16,Tp=20,Bm=30,mn=-150,mx=450,bw=44;const x=i=>L+(i+.5)*(W-L-R)/9,y=v=>Tp+(mx-v)/(mx-mn)*(H-Tp-Bm);let s='';
+for(let v=-100;v<=400;v+=100)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#ebebeb"/><text x="${L-6}" y="${y(v)+4}" font-size="11" text-anchor="end">${v}</text>`;
+s+=`<line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="#9d9cbf" stroke-width="1.5"/>`;
+CA.forEach((v,i)=>{const c=v<0?'#e21f35':'#1f9d55',t=Math.min(y(v),y(0)),h=Math.abs(y(v)-y(0));s+=`<rect x="${x(i)-bw/2}" y="${t}" width="${bw}" height="${Math.max(h,1)}" rx="3" fill="${c}"/><text x="${x(i)}" y="${v<0?y(v)+14:y(v)-6}" font-size="11" font-weight="700" text-anchor="middle" fill="${c}">${v<0?'−':'+'}${f(Math.abs(v),1)}</text><text x="${x(i)}" y="${H-10}" font-size="12" font-weight="700" text-anchor="middle">T${i+1}</text>`});
+const pa=x(4)+(x(5)-x(4))*(8.0/45.6);s+=`<line x1="${pa}" x2="${pa}" y1="${y(0)-40}" y2="${y(0)}" stroke="#292663" stroke-width="2" stroke-dasharray="3 3"/><text x="${pa}" y="${y(0)-46}" font-size="12" font-weight="700" text-anchor="middle">Hoàn vốn ~6/6</text>`;
+$('cum').innerHTML=s;}
+}
+{const RS=[['Áo TL06',265,285,305,15.6,18.0,20.1,61354],['Áo CL02',245,255,275,14.4,15.8,18.3,50342],['Quần SQ03',225,235,245,14.8,16.3,17.7,43330],['Áo sát nách SN27-01',165,175,185,14.1,16.2,18.0,33306],['Áo Caro CR03',215,225,235,15.5,'~17','~18',null],['Áo Aeroflex CR04',365,385,415,15.2,'~17','~19',null],['Combo 2 áo TL06',520,560,600,16.3,18.7,20.8,124972],['Combo CL02 + SQ03',459,479,509,15.3,16.8,18.7,95436],['Combo SN27 + SQ03',379,399,419,15.4,17.1,18.7,78400],['Tầng 1 và áo ba lỗ BL27','52–99','giữ','giữ','~10',null,null,null]];
+const pc=(a,b)=>typeof a=='number'&&typeof b=='number'?` <span class="small">+${f((b/a-1)*100,1)}%</span>`:'';const pf=v=>v==null?'–':typeof v=='number'?f(v,1)+'%':v+'%';
+$('rise').innerHTML=RS.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}k</td><td>${typeof r[2]=='number'?r[2]+'k':r[2]}${pc(r[1],r[2])}</td><td>${typeof r[3]=='number'?r[3]+'k':r[3]}${pc(r[2],r[3])}</td><td>${pf(r[4])}</td><td>${pf(r[5])}</td><td><b>${pf(r[6])}</b></td><td>${r[7]?f(r[7])+'đ':'–'}</td></tr>`).join('')+`<tr><td colspan="8" class="small" style="text-align:left;white-space:normal">Lãi tính theo công thức phí 2 sàn đã kiểm tra (TikTok 40%, Shopee 60%). CR03 và CR04 chưa có giá vốn trong phiên này nên lãi là ước tính. Giá làm tròn: từ 100k trở lên về số gần nhất có đuôi 5.000.</td></tr>`;}
+if($('cvt')){const cr=[['Doanh thu 2 sàn',M.map(x=>x.R),0],['Doanh thu sau hoàn hủy (98%)',M.map(x=>x.R*.98),1],['Phí cố định',M.map(()=>5),1],['Phần theo kết quả (3,5%)',M.map(x=>x.R*.98*.035),1],['Tổng chi phí hợp tác',M.map(x=>x.cv),1]];$('cvt').innerHTML=cr.map(([n,a,d],i)=>`<tr class="${i==4?'hl':''}"><td>${n}</td>${a.map(v=>`<td>${f(v,d)}</td>`).join('')}<td><b>${f(a.reduce((s,v)=>s+v,0),d)}</b></td></tr>`).join('')+`<tr><td>% trên doanh thu</td>${M.map(x=>`<td>${f(x.cv/x.R*100,1)}%</td>`).join('')}<td><b>${f(M.reduce((s,x)=>s+x.cv,0)/M.reduce((s,x)=>s+x.R,0)*100,1)}%</b></td></tr>`;}
+const KOCn=[30,45,120,200,250,300,350,400,450];
+const brows=[['GMV Max (quảng cáo trong giá)',M.map(x=>x.R*.1-x.bkA),1],['KOC top (giữ lịch + thưởng hoa hồng)',M.map(x=>x.bk),1],['· lấy từ quỹ quảng cáo 3%',M.map(x=>x.bkA),1],['· ngoài giá',M.map(x=>x.bkO),1],['Hoa hồng KOC trong giá (ước)',M.map(x=>x.R*.6*(x.tt/x.R*.08+(1-x.tt/x.R)*.06)),1],['Mẫu gửi KOC (trong 8% vận hành)',M.map((x,i)=>KOCn[i]*0.06),1],['8% vận hành trong giá',M.map(x=>x.R*.08),1],['Marketing thêm ngoài giá',M.map(x=>x.mk),1],['KOL nghệ sĩ (phí cứng, ngoài giá)',M.map(x=>x.kl),1],['KOC hoạt động (người)',KOCn,0,1]];
+$('budget').innerHTML=brows.map(([n,a,d,ns])=>`<tr><td>${n}</td>${a.map(v=>`<td>${f(v,d)}</td>`).join('')}<td><b>${ns?'':f(a.reduce((s,v)=>s+v,0),d)}</b></td></tr>`).join('')+`<tr><td colspan="11" class="small" style="text-align:left;white-space:normal">Hoa hồng KOC ước theo 60% doanh thu qua KOC. Mẫu gửi KOC tính 60.000đ/người/tháng (giá vốn 1 áo + phí gửi). Marketing thêm ngoài giá dùng cho quay video thuê và thưởng đua top KOC, khoảng 1% doanh thu. Phí KOC top là ước tính theo khung giá thị trường.</td></tr>`;
+
+const X=[['Thử vải, công năng (mát, nhanh khô)',30],['Sân đấu, giải đấu, người chơi thật',25],['Mặc đẹp ra phố, cặp đôi, cảm nhận khách',25],['Ưu đãi, combo, ngày sale',20]];
+$('mix').innerHTML=X.map(([n,v],i)=>`<div class="hbar" style="grid-template-columns:minmax(0,1fr) 60px"><div><div style="font-size:14px;font-weight:700;margin-bottom:4px">${n}</div><div class="t" style="height:20px"><i class="${['o','','r','o'][i]}" style="width:${v/30*100}%"></i></div></div><b style="font-size:26px;font-weight:900">${v}%</b></div>`).join('');
+
+const J=[['Mới chơi (0–3 tháng)','Mua đồ đầu tiên, chưa biết chọn gì, sợ mua sai','Áo CL02, áo TL06','Tất cổ lửng, bóng PROX48','Vợt HM009, bộ người mới chơi'],['Chơi đều (3–12 tháng)','Chơi 3–4 buổi/tuần, cần nhiều bộ để thay','Bộ ra sân áo + quần, set 3 tất','Băng tay HM108, băng chặn mồ hôi','Áo CR04, áo đôi'],['Đi giải, thi đấu','Cần đồ chuẩn thi đấu, bảo vệ khớp','Áo CR03, CR04','Bó gối HM120, băng gối HM106','Vợt HM001 Luxury'],['CLB, đội nhóm','Đồng phục cả đội, in tên CLB','Áo Caro CR03 theo đội','Tất, bóng theo thùng','Đơn đồng phục qua Zalo OA']];
+$('journey').innerHTML=J.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?'w':''}">${i==0?'<b>'+c+'</b>':c}</td>`).join('')}</tr>`).join('');
+
+const K=[['Võ Thảo review · @vothaochuyendotap',2.89,'17,98k','Review đồ tập, bán nhiều đơn','ok'],['Táo Fit · @taofitness.hehe',1.53,'9,37k','Kênh gym, fitness','ok'],['@phuocjr98',3.94,'24,65k','Gắn với shop Bóng Đá Hẻm, đồ bóng đá','warn'],['Phượng Nguyễn GUNO · @phuong.hxx',2.79,'21,04k','Gương mặt riêng của GUNO','bad'],['DUCKY X Jerseys · @duckyx.store',1.74,'7,05k','Tài khoản của shop áo đấu','bad']];
+const kl={ok:'Nên mời',warn:'Thử',bad:'Học cách làm'};
+if($('koc'))$('koc').innerHTML=K.map(r=>`<tr><td>${r[0]}</td><td>${f(r[1],2)} tỷ</td><td>${r[2]}</td><td class="w">${r[3]}</td><td><span class="pill ${r[4]}">${kl[r[4]]}</span></td></tr>`).join('');
+
+const L=[['1.1','Sale đầu năm, áo đôi đón Tết'],['10–28/1','Đơn Tết, quà Tết thể thao'],['14/2','Áo đôi, chạy lại sau Tết (làm khoảng nửa tháng)'],['3.3','5 KOC top mở màn, mùa nóng miền Nam'],['8/3','Áo nữ, quà tặng'],['4.4','Khởi động hè: sát nách, ba lỗ'],['30/4–1/5','Nghỉ lễ, đi chơi'],['5.5','Combo áo + quần'],['6.6','KOC live cùng lúc'],['7.7','Cao điểm hè'],['8.8','Cao điểm hè'],['9.9','Mục tiêu 1,2 tỷ']];
+$('cal').innerHTML=L.map(([d,t])=>`<div class="box"><b>${d}</b>${t}</div>`).join('');
+
+/* reveal on enter: children get .rv, slide gets .play when it enters (content stays visible at rest) */
+S.forEach(s=>{let i=0;s.querySelectorAll(':scope > .eyebrow, :scope > .st, :scope > .sub, :scope > .body > *, .in > *, .tx > *').forEach(el=>{el.classList.add('rv');el.style.setProperty('--i',i++)})});
+const pos=$('pos');let cur=0;const links=[...document.querySelectorAll('#tnav a')];
+const secOf=i=>{let id='';for(let k=i;k>=0;k--){if(/^p\d$/.test(S[k].id)){id=S[k].id;break}}return id};
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const s=e.target;if(!s.dataset.seen){s.dataset.seen=1;s.classList.add('play')}cur=S.indexOf(s);pos.textContent=(cur+1)+' / '+S.length;const id=secOf(cur);links.forEach(a=>a.classList.toggle('on',a.dataset.s===id))}})},{threshold:.4});
+S.forEach(s=>io.observe(s));
+const go=d=>{const n=Math.max(0,Math.min(S.length-1,cur+d));S[n].scrollIntoView({block:'start'})};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(['ArrowDown','PageDown','ArrowRight'].includes(e.key)){e.preventDefault();go(1)}if(['ArrowUp','PageUp','ArrowLeft'].includes(e.key)){e.preventDefault();go(-1)}});
+}
+</script>
+</body>
+</html>
