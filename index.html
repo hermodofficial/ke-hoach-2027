@@ -221,7 +221,7 @@ html{scroll-behavior:smooth}
 
 <section class="slide" id="s-toc">
 <span class="eyebrow">Nội dung</span>
-<h2 class="st">10 phần của kế hoạch</h2>
+<h2 class="st">9 phần của kế hoạch</h2>
 <div class="body"><div class="toc" id="toc"></div></div>
 </section>
 
@@ -993,29 +993,6 @@ html{scroll-behavior:smooth}
 <div class="body"><div class="cal" id="cal"></div></div>
 </section>
 
-<!-- 10 -->
-<section class="slide sec" id="p10"><div class="in"><span class="n">10</span><h2>Chi phí hợp tác</h2><p class="sub">Cách đồng hành và chi phí hợp tác cùng thương hiệu HERMOD.</p></div><div class="ph"><img class="kb" src="ev2.jpg" alt="Giải pickleball HERMOD tài trợ"></div></section>
-
-<section class="slide">
-<span class="eyebrow">10 · Chi phí hợp tác</span>
-<h2 class="st">Đồng hành cùng kết quả: phí cố định thấp, phần lớn gắn với doanh thu</h2>
-<p class="sub">Cố vấn kinh doanh online và truyền thông marketing đa nền tảng, trực tiếp cùng đội vận hành triển khai từ ngày đầu, cho một thương hiệu mới bắt đầu lên sàn. Phí cố định giữ ở mức tối thiểu. Phần lớn chi phí gắn với doanh thu thực tế, để quyền lợi hai bên luôn cùng chiều với kết quả kinh doanh.</p>
-<div class="body c46">
-<div class="col">
-<div class="box" style="border-left:6px solid var(--navy)"><span class="tag n">Phí cố định</span><b class="big" style="display:block;margin-top:6px">5 triệu<small style="font-size:18px;font-weight:700"> /tháng</small></b><p class="small">Mức tối thiểu để duy trì công việc hằng tháng.</p></div>
-<div class="box" style="border-left:6px solid var(--red)"><span class="tag r">Theo kết quả</span><b class="big r" style="display:block;margin-top:6px">3,5%</b><p class="small">Trên doanh thu 2 sàn, sau khi trừ đơn hoàn và đơn hủy.</p></div>
-<div class="box nv"><h3>Vì sao cách tính này hợp lý</h3><ul class="t14"><li>Tháng doanh thu thấp thì chi phí thấp, công ty không phải gánh phí cứng lớn khi mới lên sàn.</li><li>Doanh thu tăng thì hai bên cùng hưởng, nên cố vấn luôn tập trung vào kết quả bán hàng thật.</li></ul></div>
-</div>
-<div class="col">
-<div class="c2" style="display:grid;gap:12px">
-<div class="box" style="border-top:5px solid var(--navy)"><b style="font-size:28px;font-weight:900;color:var(--navy)">01</b><h3 style="margin-top:4px">Định hướng</h3><ul class="t14"><li>Chiến lược kinh doanh online và truyền thông marketing đa nền tảng cho cả thương hiệu.</li><li>Sản phẩm chủ lực, giá bán, combo, các đợt tăng giá.</li><li>Chiến lược KOC top, KOC nhỏ, KOL nghệ sĩ.</li></ul></div>
-<div class="box" style="border-top:5px solid var(--red)"><b style="font-size:28px;font-weight:900;color:var(--red)">02</b><h3 style="margin-top:4px">Trực tiếp làm cùng đội</h3><ul class="t14"><li>Dựng 2 shop, đăng sản phẩm, chương trình khuyến mãi và ngày sale.</li><li>Kịch bản video, livestream, video AI; đăng đa nền tảng: TikTok, Shopee Video, Facebook, YouTube Shorts.</li><li>Trực tiếp làm việc và đàm phán với KOC.</li></ul></div>
-<div class="box" style="border-top:5px solid var(--orange)"><b style="font-size:28px;font-weight:900;color:var(--orange)">03</b><h3 style="margin-top:4px">Đào tạo và điều phối đội</h3><ul class="t14"><li>Đào tạo từng vị trí: vận hành, content, booking, livestream.</li><li>Điều phối, giao việc hằng tuần, theo dõi tiến độ.</li><li>Đánh giá hiệu quả công việc, để đội tự vận hành được.</li></ul></div>
-<div class="box" style="border-top:5px solid #5d5ab0"><b style="font-size:28px;font-weight:900;color:#5d5ab0">04</b><h3 style="margin-top:4px">Đo và điều chỉnh</h3><ul class="t14"><li>Theo dõi số liệu bán hàng hằng tuần.</li><li>Báo cáo Ban Giám đốc hằng tháng.</li><li>Điều chỉnh kế hoạch khi thị trường hoặc sàn thay đổi.</li></ul></div>
-</div>
-</div>
-</div></section>
-
 </main>
 
 <script>
@@ -1025,7 +1002,7 @@ const f=(n,d=0)=>n.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFracti
 const S=[...document.querySelectorAll('.slide')];
 S.forEach((s,i)=>{s.dataset.n=String(i+1).padStart(2,'0')+' / '+S.length;if(!s.id)s.id='s'+(i+1)});
 
-const T=[['p1','Thương hiệu','Điểm mạnh, định vị'],['p2','Thị trường','Kalodata 180 ngày, giá, thời tiết'],['p3','Đối thủ','Coolmate và shop bán áo giống HERMOD'],['p4','Sản phẩm & combo','3 tầng, 12 combo'],['p5','Lộ trình','5 key, 3 giai đoạn'],['p6','Tài chính','Doanh thu, tăng giá, tính giá'],['p7','Nội dung','Tuyến video, campaign'],['p8','Booking & live','KOC, KOL nghệ sĩ, ngân sách, live'],['p9','Vận hành','Nhân sự, lịch ngày sale'],['p10','Hợp tác','Chi phí cố vấn']];
+const T=[['p1','Thương hiệu','Điểm mạnh, định vị'],['p2','Thị trường','Kalodata 180 ngày, giá, thời tiết'],['p3','Đối thủ','Coolmate và shop bán áo giống HERMOD'],['p4','Sản phẩm & combo','3 tầng, 12 combo'],['p5','Lộ trình','5 key, 3 giai đoạn'],['p6','Tài chính','Doanh thu, tăng giá, tính giá'],['p7','Nội dung','Tuyến video, campaign'],['p8','Booking & live','KOC, KOL nghệ sĩ, ngân sách, live'],['p9','Vận hành','Nhân sự, lịch ngày sale']];
 $('toc').innerHTML=T.map((t,i)=>`<a href="#${t[0]}"><b>${String(i+1).padStart(2,'0')}</b><span>${t[1]}<small>${t[2]}</small></span></a>`).join('');
 const SN={'Sản phẩm & combo':'Sản phẩm','Booking & live':'Booking'};$('tnav').innerHTML=T.map(t=>`<a href="#${t[0]}" data-s="${t[0]}">${SN[t[1]]||t[1]}</a>`).join('');
 
